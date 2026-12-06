@@ -93,6 +93,7 @@ nav a:nth-child(7){--c:#9d174d}
 @keyframes drop{to{transform:translate(60px,110vh) rotate(540deg)}}
 @media (prefers-reduced-motion:reduce){#fall{display:none}}
 .lv button{flex:1;font-weight:700}.lv button[aria-pressed="true"]{background:#c92a2a;color:#fff;border-color:#c92a2a}
+#glyph{font-size:1.1rem;text-align:center}#glyph b{font-size:2.8rem;vertical-align:middle}
 #splash{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;cursor:pointer;animation:bye .6s ease 3s forwards}
 #splash svg{width:200px;border:0;background:none;animation:bloom 1.4s ease both}
 #splash b{font-size:2rem;color:var(--accent)}
@@ -122,7 +123,7 @@ nav a:nth-child(7){--c:#9d174d}
 <section id="s-home" hidden></section>
 <section id="s-kanji" hidden>
 <h2>কাঞ্জি ও লেখার নিয়ম</h2><dialog id="dlg" aria-label="কাঞ্জি লেখার নিয়ম"><button id="close">✕ বন্ধ করুন</button>
-<div class="study"><svg id="svg" viewBox="0 0 100 100" aria-label="দাগের ক্রম"></svg>
+<div class="study"><div id="glyph" class="jp"></div><svg id="svg" viewBox="0 0 100 100" aria-label="দাগের ক্রম"></svg>
 <div id="step" aria-live="polite"></div>
 <div class="ctl" id="ctl"><button id="prev">◀ আগের দাগ</button><button id="next">পরের দাগ ▶</button><button id="again">▶ পুরোটা দেখান</button></div>
 <div id="strip"></div>
@@ -1113,7 +1114,7 @@ function setup(){run++;at=0;const S=K[cur][9],s=$('svg'),strip=$('strip');strip.
   if(!S){s.replaceChildren();const t=el('text',{x:50,y:76,'text-anchor':'middle','font-size':72,style:'fill:var(--fg)',class:'jp'});t.textContent=K[cur][0];s.append(t);$('step').textContent='এই কাঞ্জির লেখার নিয়ম এখনও যোগ হয়নি।';return}
   S.forEach((d,i)=>{const f=document.createElement('figure'),m=el('svg',{viewBox:'0 0 100 100'});dot(m,frame(m,S,i+1),i+1);f.append(m,num2(i+1)+' নং দাগ');f.onclick=()=>step(i+1);strip.append(f)});
   frame(s,S,0)}
-function show(i){cur=i;const k=K[i];
+function show(i){cur=i;const k=K[i];$('glyph').innerHTML='আপনি চেপেছেন: <b lang="ja">'+k[0]+'</b> · '+k[1];
   [...$('pick').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
   $('info').innerHTML=`<dt>অর্থ</dt><dd class="big">${k[1]}</dd><dt>English</dt><dd>${k[2]}</dd><dt>কুন</dt><dd><span class="jp">${k[3]||'—'}</span> · ${k[4]} · ${k[5]}</dd><dt>অন</dt><dd><span class="jp">${k[6]}</span> · ${k[7]} · ${k[8]}</dd>`;
   setup()}
