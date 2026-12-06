@@ -1,0 +1,1211 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ঘরে বসে কাঞ্জি শিখি</title>
+<style>[hidden]{display:none!important}body{margin:0}</style>
+</head>
+<body>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>
+/* layout: masthead, three tabs, content grid, footer credit */
+:root{--bg:#f5f7fb;--card:#fff;--fg:#17223b;--muted:#5b6682;--line:#dde2ee;--accent:#c8362f;--on:#fff;--ghost:#e6e8f0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10162a;--card:#1a2239;--fg:#eef0f8;--muted:#a3adc8;--line:#2e3856;--accent:#ff7a6e;--on:#10162a;--ghost:#303a58;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10162a;--card:#1a2239;--fg:#eef0f8;--muted:#a3adc8;--line:#2e3856;--accent:#ff7a6e;--on:#10162a;--ghost:#303a58;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 "Hind Siliguri",sans-serif;padding-inline:16px}
+.wrap{max-width:860px;margin:auto;padding-block:20px}
+h1{margin:0;font-size:2rem;line-height:1.35;color:var(--accent)}
+h2{font-size:1.25rem;margin:20px 0 10px}
+.muted{color:var(--muted)}
+nav{display:flex;gap:8px;margin-top:16px}
+nav a{flex:1;text-align:center;padding:8px 4px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;background:var(--card);font-weight:500}
+nav a[aria-current]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.jp{font-family:"Noto Sans JP",sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.pick{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);padding:6px 12px}
+.pick button{font:700 1.8rem "Noto Sans JP",sans-serif;padding:8px 0}
+button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.study{display:flex;flex-wrap:wrap;gap:20px;margin-top:14px;align-items:flex-start}
+svg{width:260px;max-width:100%;aspect-ratio:1;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.info{flex:1;min-width:220px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0 0 12px}
+dt{color:var(--muted)}dd{margin:0}
+.big{font-size:1.5rem;font-weight:700}
+input{font:inherit;width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);margin:16px 0 12px}
+footer{margin-top:32px;padding-top:12px;border-top:1px solid var(--line);text-align:center}
+#lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px}#lessons button[aria-pressed="true"]{background:#087f5b;color:#fff;border-color:#087f5b}
+details{margin-bottom:10px}
+summary{cursor:pointer;font-size:1.15rem}
+details[open] summary{color:var(--accent);margin-bottom:8px}
+/* colour layer */
+body{background:linear-gradient(160deg,color-mix(in srgb,#ff7eb3 18%,var(--bg)),color-mix(in srgb,#ffc94a 14%,var(--bg)) 45%,color-mix(in srgb,#3fc6c0 18%,var(--bg)));min-height:100vh}
+header{background:linear-gradient(120deg,#c2255c,#7048e8 55%,#1864ab);border-radius:16px;padding:18px;color:#fff}
+header h1,header .muted{color:#fff}
+nav a:nth-child(1){--c:#1864ab}nav a:nth-child(2){--c:#c2410c}nav a:nth-child(3){--c:#c92a2a}nav a:nth-child(4){--c:#087f5b}
+nav a{border:2px solid var(--c)}
+nav a[aria-current]{background:var(--c);border-color:var(--c);color:#fff}
+.pick>:nth-child(5n+1),.grid>:nth-child(5n+1),#gram>:nth-child(5n+1){--c:#e8590c}
+.pick>:nth-child(5n+2),.grid>:nth-child(5n+2),#gram>:nth-child(5n+2){--c:#0ca678}
+.pick>:nth-child(5n+3),.grid>:nth-child(5n+3),#gram>:nth-child(5n+3){--c:#7048e8}
+.pick>:nth-child(5n+4),.grid>:nth-child(5n+4),#gram>:nth-child(5n+4){--c:#d6336c}
+.pick>:nth-child(5n),.grid>:nth-child(5n),#gram>:nth-child(5n){--c:#1c7ed6}
+.pick button,.grid .card,#gram .card{background:color-mix(in srgb,var(--c) 14%,var(--card));border:2px solid var(--c)}
+.pick button[aria-pressed="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+details[open] summary{color:var(--fg)}
+#again{background:#c2255c;border-color:#c2255c;color:#fff}
+.menu{display:grid;gap:14px}
+.menu a{display:flex;flex-direction:column;align-items:center;text-align:center;padding:20px;border-radius:16px;background:var(--c);color:#fff;text-decoration:none}
+.menu span{font-size:2.4rem;font-weight:700}.menu b{font-size:1.4rem}
+h3{font-size:1.05rem;margin:16px 0 4px}p{margin:6px 0}
+.box{background:var(--card);border-radius:8px;padding:10px 12px;margin:8px 0}
+.flags{display:flex;gap:10px;margin-bottom:8px}.flags svg{width:auto;height:34px;aspect-ratio:auto;border:0;border-radius:3px;background:none}
+dialog{width:min(420px,94vw);max-height:92vh;overflow:auto;border:2px solid var(--accent);border-radius:14px;background:var(--card);color:var(--fg);padding:12px}
+dialog::backdrop{background:#000a}
+dialog .study{flex-direction:column;align-items:center;gap:10px}
+dialog .info{min-width:0;width:100%;flex:none}
+#close{display:block;margin-left:auto}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+#step{font-weight:700;font-size:1.15rem;text-align:center}
+#strip{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%}
+#strip figure{margin:0;text-align:center}#strip svg{width:100%}
+.pick button{position:relative}
+details details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.pick button.none::after{content:"";position:absolute;top:4px;right:4px;width:9px;height:9px;border-radius:50%;background:#2fb344}
+nav{flex-wrap:wrap}nav a{min-width:30%}nav a[href="#kanji"]{--c:#c92a2a!important}
+nav a:nth-child(5){--c:#6741d9}nav a:nth-child(6){--c:#1864ab}
+.say{padding:2px 8px}.kana{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.kana button{padding:6px 0;min-width:0;font-size:.85rem}
+#qq{font-size:3rem;text-align:center}#qo{display:grid;gap:8px;margin:10px 0}
+#qo .ok{background:#2b8a3e;color:#fff}#qo .no{background:#c92a2a;color:#fff}
+nav a:nth-child(7){--c:#9d174d}
+.q input{width:auto;margin:0 8px 0 0;padding:0}.q{margin:10px 0}.q label{display:block;padding:6px 8px;border-radius:6px;cursor:pointer}.q .ok{background:#2b8a3e;color:#fff}.q .no{background:#c92a2a;color:#fff}
+#start,#submit{background:#9d174d;color:#fff;border-color:#9d174d}
+.beta{margin:12px 0 0;padding:8px 12px;border:1px solid var(--accent);border-radius:8px;background:var(--card);font-size:.9rem}
+.deco{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.deco button[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+#scene{display:block;width:100%;height:auto;aspect-ratio:12/5;margin-top:10px;border:0;border-radius:14px}
+#fall{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+#fall i{position:absolute;top:-20px;width:12px;height:10px;border-radius:70% 0 70% 0;opacity:.75;animation:drop linear infinite}
+@keyframes drop{to{transform:translate(60px,110vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){#fall{display:none}}
+.lv button{flex:1;font-weight:700}.lv button[aria-pressed="true"]{background:#c92a2a;color:#fff;border-color:#c92a2a}
+#splash{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;cursor:pointer;animation:bye .6s ease 3s forwards}
+#splash svg{width:200px;border:0;background:none;animation:bloom 1.4s ease both}
+#splash b{font-size:2rem;color:var(--accent)}
+@keyframes bloom{from{transform:scale(.3) rotate(-90deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){#splash svg{animation:none}}
+</style>
+<div id="splash" onclick="this.hidden=true">
+<svg viewBox="-60 -60 120 120" role="img" aria-label="কাঠগোলাপ ফুল">
+<defs><radialGradient id="pt" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="54"><stop offset="0" stop-color="#f29a0c"/><stop offset=".3" stop-color="#ffd53d"/><stop offset=".65" stop-color="#fffdf3"/><stop offset="1" stop-color="#fff"/></radialGradient>
+<path id="p" d="M0 0C-22 -10 -32 -38 -14 -50C2 -60 24 -46 22 -30C20 -16 10 -6 0 0Z" fill="url(#pt)" stroke="#d9b878" stroke-width=".8"/></defs>
+<use href="#p"/><use href="#p" transform="rotate(72)"/><use href="#p" transform="rotate(144)"/><use href="#p" transform="rotate(216)"/><use href="#p" transform="rotate(288)"/>
+<circle r="3.5" fill="#e07b00"/></svg>
+<b>Sayem Sheikh</b>
+<span class="muted">ঘরে বসে কাঞ্জি শিখি</span>
+</div>
+<div class="wrap">
+<header><div class="flags">
+<svg viewBox="0 0 30 18" role="img" aria-label="বাংলাদেশের পতাকা"><rect width="30" height="18" fill="#006a4e"/><circle cx="13.5" cy="9" r="6" fill="#f42a41"/></svg>
+<svg viewBox="0 0 27 18" role="img" aria-label="জাপানের পতাকা"><rect width="27" height="18" fill="#fff"/><circle cx="13.5" cy="9" r="5.4" fill="#bc002d"/></svg></div><h1>ঘরে বসে কাঞ্জি শিখি</h1><div class="muted">JLPT N5 ও N4 · নির্মাতা: <b>Sayem Sheikh</b></div></header>
+<div class="deco" role="group" aria-label="থিম ও সুর"><button data-t="sakura">🌸 সাকুরা</button><button data-t="fuji">🗻 ফুজি</button><button data-t="momiji">🍁 শরৎ</button><button data-t="night">🌙 রাত</button><button id="music" aria-pressed="false">♪ সুর চালু করুন</button></div>
+<svg id="scene" viewBox="0 0 360 150" role="img" aria-label="জাপানের দৃশ্য"></svg><div id="fall" aria-hidden="true"></div>
+
+<p class="beta">⚠️ পরীক্ষামূলক সংস্করণ। ভুল থাকতে পারে, তাই বই বা শিক্ষকের সাথে মিলিয়ে নিন। ভুল পেলে স্ক্রিনশটসহ Sayem Sheikh-কে জানান।</p>
+
+<nav><a href="#kanji">কাঞ্জি</a><a href="#quiz">কুইজ</a><a href="#test">টেস্ট</a></nav>
+<section id="s-home" hidden></section>
+<section id="s-kanji" hidden>
+<h2>কাঞ্জি ও লেখার নিয়ম</h2><dialog id="dlg" aria-label="কাঞ্জি লেখার নিয়ম"><button id="close">✕ বন্ধ করুন</button>
+<div class="study"><svg id="svg" viewBox="0 0 100 100" aria-label="দাগের ক্রম"></svg>
+<div id="step" aria-live="polite"></div>
+<div class="ctl" id="ctl"><button id="prev">◀ আগের দাগ</button><button id="next">পরের দাগ ▶</button><button id="again">▶ পুরোটা দেখান</button></div>
+<div id="strip"></div>
+<div class="info"><dl id="info"></dl></div></div></dialog>
+<h2>সব কাঞ্জি</h2><p class="muted">যেকোনো কাঞ্জিতে চাপ দিন। চাপ দিলে লেখার নিয়ম দেখাবে।</p><div class="ctl lv"><button id="l5" aria-pressed="true">N5 কাঞ্জি</button><button id="l4" aria-pressed="false">N4 কাঞ্জি</button></div><h3 id="lvh"></h3><div class="pick" id="pick"></div>
+</section>
+<section id="s-vocabulary" hidden><input id="q" type="search" placeholder="খুঁজুন: বাংলা, English বা romaji" aria-label="শব্দ খুঁজুন"><div id="lessons"></div><h2 id="lh"></h2><div class="grid" id="words"></div></section>
+<section id="s-grammar" hidden><h2>গ্রামার</h2><div id="gram"></div></section>
+<section id="s-kana" hidden><h2>হিরাগানা</h2><div class="kana" id="hira"></div><h2>কাতাকানা</h2><div class="kana" id="kata"></div><p class="muted">অক্ষরে চাপ দিলে উচ্চারণ শোনার চেষ্টা করবে।</p></section>
+<section id="s-quiz" hidden><h2>কুইজ</h2><div class="ctl"><button id="qv" hidden>শব্দ</button><button id="qk" hidden>কাঞ্জি</button></div><div class="card"><div id="qq" class="jp"></div><div id="qo"></div><p id="qr" aria-live="polite"></p><button id="qn">পরের প্রশ্ন ▶</button></div></section>
+<section id="s-test" hidden><h2>কাঞ্জি টেস্ট</h2><p class="muted">৩০টা কাঞ্জির অর্থ, সময় ২০ মিনিট। কাঞ্জি পাতায় যে লেভেল বেছে রাখবেন, কুইজ ও টেস্ট সেই লেভেলের হবে।</p><button id="start">টেস্ট শুরু করুন</button><div id="clock" class="big"></div><div id="paper"></div><button id="submit" hidden>জমা দিন</button><p id="result" class="big" aria-live="polite"></p></section>
+<footer class="muted"><span id="count"></span><br>© 2026 Sayem Sheikh</footer>
+</div>
+<script>
+// [kanji, bn meaning, en meaning, kun, kun bn, kun en, on, on bn, on en, strokes]
+const K=[
+['一','এক','one','ひと','হিতো','hito','イチ','ইচি','ichi',['M15 52L85 50']],
+['二','দুই','two','ふた','ফুতা','futa','ニ','নি','ni',['M28 32L72 31','M14 74L86 73']],
+['三','তিন','three','み','মি','mi','サン','সান','san',['M24 22L76 21','M28 49L72 48','M14 80L86 79']],
+['人','মানুষ','person','ひと','হিতো','hito','ジン','জিন','jin',['M52 14C50 45 38 68 14 86','M49 40C58 62 70 76 88 85']],
+['口','মুখ','mouth','くち','কুচি','kuchi','コウ','কোও','kō',['M25 25L25 78','M25 25L76 25L76 78','M25 72L76 72']],
+['日','সূর্য, দিন','sun, day','ひ','হি','hi','ニチ','নিচি','nichi',['M30 15L30 86','M30 15L70 15L70 86','M30 48L70 48','M30 80L70 80']],
+['月','চাঁদ, মাস','moon, month','つき','ৎসুকি','tsuki','ゲツ','গেৎসু','getsu',['M34 14C34 50 32 70 18 88','M34 14L73 14L73 82Q73 90 62 85','M34 37L73 37','M33 58L73 58']],
+['山','পাহাড়','mountain','やま','ইয়ামা','yama','サン','সান','san',['M50 15L50 80','M20 40L20 80L80 80','M80 36L80 85']],
+['川','নদী','river','かわ','কাওয়া','kawa','セン','সেন','sen',['M28 18C28 55 25 72 14 88','M50 24L50 76','M78 16L78 87']],
+['木','গাছ','tree','き','কি','ki','モク','মোকু','moku',['M15 35L85 35','M50 12L50 90','M49 36C40 56 28 68 13 78','M51 36C60 56 72 68 87 78']]];
+// [japanese, bn pron, romaji, bn meaning, en meaning]
+const V=[['わたし','ওয়াতাশি','watashi','আমি','I'],['あなた','আনাতা','anata','আপনি','you'],['せんせい','সেনসেই','sensei','শিক্ষক','teacher'],['がくせい','গাকুসেই','gakusei','ছাত্র','student'],['ともだち','তোমোদাচি','tomodachi','বন্ধু','friend'],['かぞく','কাযোকু','kazoku','পরিবার','family'],['いえ','ইএ','ie','বাড়ি','house'],['がっこう','গাক্কোও','gakkō','স্কুল','school'],['かいしゃ','কাইশা','kaisha','কোম্পানি','company'],['えき','একি','eki','স্টেশন','station'],['でんしゃ','দেনশা','densha','ট্রেন','train'],['ほん','হোন','hon','বই','book'],['みず','মিযু','mizu','পানি','water'],['ごはん','গোহান','gohan','ভাত, খাবার','rice, meal'],['たべる','তাবেরু','taberu','খাওয়া','to eat'],['のむ','নোমু','nomu','পান করা','to drink'],['いく','ইকু','iku','যাওয়া','to go'],['くる','কুরু','kuru','আসা','to come'],['みる','মিরু','miru','দেখা','to see'],['おおきい','ওওকিই','ōkii','বড়','big']];
+// ch: pattern, title, explanation[], formula, examples [jp,bn pron,romaji,bn,en], tip, practice [question, answer]
+const G=[
+{p:'A は B です',t:'"A হলো B" বলা',x:['নিজের বা অন্য কিছুর পরিচয় দিতে এই বাক্য লাগে। জাপানি ভাষার সবচেয়ে প্রথম ও দরকারি গঠন এটা।','は হলো বিষয় চিহ্ন। যে বিষয়ে কথা বলছেন তার পরে বসে। এখানে は লেখা হলেও পড়া হয় "ওয়া"।','です বাক্যের শেষে বসে ভদ্রভাবে "হয়" বা "হলো" বোঝায়। বাংলায় অনেক সময় এটা অনুবাদ করতে হয় না।','"না" বলতে です বদলে ではありません (দেওয়া আরিমাসেন) বা কথায় じゃありません (জা আরিমাসেন) বলুন।'],
+f:'বিষয় + は + পরিচয় + です',e:[['わたしは がくせいです。','ওয়াতাশি ওয়া গাকুসেই দেস','watashi wa gakusei desu','আমি ছাত্র।','I am a student.'],['ともだちは せんせいです。','তোমোদাচি ওয়া সেনসেই দেস','tomodachi wa sensei desu','আমার বন্ধু শিক্ষক।','My friend is a teacher.'],['わたしは せんせいではありません。','ওয়াতাশি ওয়া সেনসেই দেওয়া আরিমাসেন','watashi wa sensei dewa arimasen','আমি শিক্ষক নই।','I am not a teacher.']],
+m:'は যখন বিষয় চিহ্ন, তখন "হা" নয়, "ওয়া" পড়বেন।',q:['"আমি সায়েম" জাপানিতে কী হবে?','わたしは サエムです。 (ওয়াতাশি ওয়া সায়েমু দেস)']},
+{p:'〜ですか',t:'প্রশ্ন করা',x:['সাধারণ বাক্যের শেষে か (কা) যোগ করলেই প্রশ্ন হয়ে যায়।','বাংলা বা ইংরেজির মতো শব্দের জায়গা বদলাতে হয় না।','জাপানিতে প্রশ্নের শেষে সাধারণত "?" না দিয়ে 。 দেওয়া হয়।','উত্তরে "হ্যাঁ" হলো はい (হাই), "না" হলো いいえ (ইইএ)।'],
+f:'বাক্য + か',e:[['がくせいですか。','গাকুসেই দেস কা','gakusei desu ka','আপনি কি ছাত্র?','Are you a student?'],['はい、がくせいです。','হাই, গাকুসেই দেস','hai, gakusei desu','হ্যাঁ, আমি ছাত্র।','Yes, I am a student.'],['いいえ、がくせいではありません。','ইইএ, গাকুসেই দেওয়া আরিমাসেন','iie, gakusei dewa arimasen','না, আমি ছাত্র নই।','No, I am not a student.']],
+m:'あなた (আপনি) বারবার বলা অভদ্র শোনাতে পারে। নাম জানলে নামের সাথে さん (সান) বলুন।',q:['"এটা কি বই?" প্রশ্নটা বলুন। (これ = এটা)','これは ほんですか。 (কোরে ওয়া হোন দেস কা)']},
+{p:'A の B',t:'কার জিনিস বা কিসের সম্পর্ক',x:['の (নো) দুটো বিশেষ্যকে জুড়ে দেয়। বাংলার "র / এর"-এর মতো।','আগের শব্দটা মালিক বা পরিচয়, পরের শব্দটা আসল জিনিস।','মালিকানা ছাড়াও ধরন বোঝায়, যেমন にほんごの ほん = জাপানি ভাষার বই।','জিনিসের নাম আগে থেকে জানা থাকলে বাদ দেওয়া যায়: わたしのです = এটা আমার।'],
+f:'মালিক + の + জিনিস',e:[['わたしの ほんです。','ওয়াতাশি নো হোন দেস','watashi no hon desu','এটা আমার বই।','It is my book.'],['ともだちの いえです。','তোমোদাচি নো ইএ দেস','tomodachi no ie desu','এটা বন্ধুর বাড়ি।','It is my friend\'s house.'],['にほんごの せんせいです。','নিহোনগো নো সেনসেই দেস','nihongo no sensei desu','তিনি জাপানি ভাষার শিক্ষক।','He or she is a Japanese teacher.']],
+m:'ক্রম উল্টাবেন না। わたしの ほん = আমার বই।',q:['"আমার পরিবার" কী হবে?','わたしの かぞく (ওয়াতাশি নো কাযোকু)']},
+{p:'〜を 〜ます',t:'কোন কাজ কিসের উপর',x:['を (ও) বসে সেই জিনিসের পরে, যার উপর কাজটা হচ্ছে। যেমন কী খাচ্ছেন, কী দেখছেন।','জাপানি বাক্যে ক্রিয়া সবার শেষে বসে, বাংলার মতোই।','ます (মাস) হলো ক্রিয়ার ভদ্র রূপ। এতে অভ্যাস বা ভবিষ্যৎ বোঝায়।','"না" বলতে ます বদলে ません (মাসেন)। অতীত বলতে ました (মাশিতা)।'],
+f:'কর্তা + は + জিনিস + を + ক্রিয়া ます',e:[['みずを のみます。','মিযু ও নোমিমাস','mizu o nomimasu','আমি পানি পান করি।','I drink water.'],['ごはんを たべました。','গোহান ও তাবেমাশিতা','gohan o tabemashita','আমি ভাত খেয়েছি।','I ate a meal.'],['テレビを みません。','তেরেবি ও মিমাসেন','terebi o mimasen','আমি টিভি দেখি না।','I do not watch TV.']],
+m:'を আর お দুটোই "ও" শোনায়, কিন্তু চিহ্ন হিসেবে সবসময় を লিখবেন।',q:['"আমি বই দেখি" বলুন।','ほんを みます。 (হোন ও মিমাস)']},
+{p:'(জায়গা) に いきます',t:'কোথায় যাচ্ছেন',x:['に (নি) গন্তব্যের পরে বসে, মানে কোন দিকে বা কোথায় যাওয়া হচ্ছে।','সাধারণত তিনটা ক্রিয়ার সাথে আসে: いきます (যাই), きます (আসি), かえります (ফিরি)।','に-এর জায়গায় へ-ও বলা যায়। চিহ্ন হিসেবে へ পড়া হয় "এ"।','কিসে করে যাচ্ছেন বোঝাতে で (দে): でんしゃで = ট্রেনে করে।'],
+f:'জায়গা + に + いきます / きます / かえります',e:[['がっこうに いきます。','গাক্কোও নি ইকিমাস','gakkō ni ikimasu','আমি স্কুলে যাই।','I go to school.'],['いえに かえります。','ইএ নি কাএরিমাস','ie ni kaerimasu','আমি বাড়ি ফিরি।','I go back home.'],['でんしゃで かいしゃに いきます。','দেনশা দে কাইশা নি ইকিমাস','densha de kaisha ni ikimasu','আমি ট্রেনে অফিসে যাই।','I go to the office by train.']],
+m:'নিজের বাড়িতে ফেরার জন্য いきます নয়, かえります বলুন।',q:['"আমি স্টেশনে যাই" বলুন।','えきに いきます。 (একি নি ইকিমাস)']}];
+const KX=`四|চার|four|よん|シ
+五|পাঁচ|five|いつ|ゴ
+六|ছয়|six|むっ|ロク
+七|সাত|seven|なな|シチ
+八|আট|eight|やっ|ハチ
+九|নয়|nine|ここの|キュウ
+十|দশ|ten|とお|ジュウ
+百|একশ|hundred||ヒャク
+千|হাজার|thousand|ち|セン
+万|দশ হাজার|ten thousand||マン
+円|ইয়েন, গোল|yen, circle|まる|エン
+火|আগুন|fire|ひ|カ
+水|পানি|water|みず|スイ
+金|টাকা, সোনা|money, gold|かね|キン
+土|মাটি|soil|つち|ド
+年|বছর|year|とし|ネン
+時|সময়|time, hour|とき|ジ
+分|মিনিট, ভাগ|minute, part|わ|フン
+半|অর্ধেক|half||ハン
+今|এখন|now|いま|コン
+週|সপ্তাহ|week||シュウ
+毎|প্রতি|every||マイ
+男|পুরুষ|man|おとこ|ダン
+女|নারী|woman|おんな|ジョ
+子|শিশু|child|こ|シ
+父|বাবা|father|ちち|フ
+母|মা|mother|はは|ボ
+友|বন্ধু|friend|とも|ユウ
+上|উপরে|up|うえ|ジョウ
+下|নিচে|down|した|カ
+左|বাম|left|ひだり|サ
+右|ডান|right|みぎ|ウ
+中|ভেতরে, মাঝে|inside, middle|なか|チュウ
+外|বাইরে|outside|そと|ガイ
+前|সামনে, আগে|front, before|まえ|ゼン
+後|পেছনে, পরে|behind, after|あと|ゴ
+間|মাঝখান|between|あいだ|カン
+東|পূর্ব|east|ひがし|トウ
+西|পশ্চিম|west|にし|セイ
+南|দক্ষিণ|south|みなみ|ナン
+北|উত্তর|north|きた|ホク
+田|ধানক্ষেত|rice field|た|デン
+天|আকাশ, স্বর্গ|heaven|あめ|テン
+気|মন, বাতাস|spirit, air||キ
+雨|বৃষ্টি|rain|あめ|ウ
+空|আকাশ|sky|そら|クウ
+花|ফুল|flower|はな|カ
+魚|মাছ|fish|さかな|ギョ
+大|বড়|big|おお|ダイ
+小|ছোট|small|ちい|ショウ
+高|উঁচু, দামি|high, expensive|たか|コウ
+安|সস্তা|cheap|やす|アン
+長|লম্বা|long|なが|チョウ
+新|নতুন|new|あたら|シン
+古|পুরনো|old|ふる|コ
+多|অনেক|many|おお|タ
+少|অল্প|few|すく|ショウ
+白|সাদা|white|しろ|ハク
+行|যাওয়া|go|い|コウ
+来|আসা|come|く|ライ
+出|বের হওয়া|exit|で|シュツ
+入|ঢোকা|enter|はい|ニュウ
+見|দেখা|see|み|ケン
+聞|শোনা|hear|き|ブン
+話|কথা বলা|speak|はな|ワ
+読|পড়া|read|よ|ドク
+書|লেখা|write|か|ショ
+言|বলা|say|い|ゲン
+食|খাওয়া|eat|た|ショク
+飲|পান করা|drink|の|イン
+立|দাঁড়ানো|stand|た|リツ
+休|বিশ্রাম|rest|やす|キュウ
+会|দেখা করা|meet|あ|カイ
+買|কেনা|buy|か|バイ
+学|শেখা|study|まな|ガク
+校|বিদ্যালয়|school||コウ
+先|আগে|ahead|さき|セン
+生|জন্ম, জীবন|life, birth|い|セイ
+名|নাম|name|な|メイ
+本|বই, মূল|book, origin|もと|ホン
+語|ভাষা|language|かた|ゴ
+何|কী|what|なに|カ
+車|গাড়ি|car|くるま|シャ
+電|বিদ্যুৎ|electricity||デン
+駅|স্টেশন|station||エキ
+道|রাস্তা|road|みち|ドウ
+店|দোকান|shop|みせ|テン
+社|কোম্পানি|company||シャ
+国|দেশ|country|くに|コク
+目|চোখ|eye|め|モク
+耳|কান|ear|みみ|ジ
+手|হাত|hand|て|シュ
+足|পা|foot|あし|ソク
+力|শক্তি|power|ちから|リョク
+午|দুপুর|noon||ゴ
+牛|গরু|cow|うし|ギュウ
+犬|কুকুর|dog|いぬ|ケン
+米|চাল|rice|こめ|ベイ
+元|মূল, উৎস|origin|もと|ゲン
+兄|বড় ভাই|older brother|あに|ケイ
+門|ফটক|gate||モン
+青|নীল|blue|あお|セイ
+赤|লাল|red|あか|セキ
+夕|সন্ধ্যা|evening|ゆう|セキ
+早|তাড়াতাড়ি|early|はや|ソウ
+文|বাক্য, লেখা|sentence|ふみ|ブン
+字|অক্ষর|character||ジ
+正|সঠিক|correct|ただ|セイ
+工|নির্মাণ কাজ|construction||コウ
+公|সর্বসাধারণের|public||コウ`,WX=`かれ|সে (পুরুষ)|he
+かのじょ|সে (নারী)|she
+ひと|মানুষ|person
+おとこのこ|ছেলে|boy
+おんなのこ|মেয়ে|girl
+こども|শিশু|child
+おとな|বড় মানুষ|adult
+ちち|আমার বাবা|my father
+はは|আমার মা|my mother
+おとうさん|বাবা|father
+おかあさん|মা|mother
+あに|বড় ভাই|older brother
+あね|বড় বোন|older sister
+おとうと|ছোট ভাই|younger brother
+いもうと|ছোট বোন|younger sister
+いしゃ|ডাক্তার|doctor
+かいしゃいん|চাকরিজীবী|office worker
+ゼロ|শূন্য|zero
+いち|এক|one
+に|দুই|two
+さん|তিন|three
+よん|চার|four
+ご|পাঁচ|five
+ろく|ছয়|six
+なな|সাত|seven
+はち|আট|eight
+きゅう|নয়|nine
+じゅう|দশ|ten
+ひゃく|একশ|hundred
+せん|হাজার|thousand
+まん|দশ হাজার|ten thousand
+いま|এখন|now
+きょう|আজ|today
+あした|আগামীকাল|tomorrow
+きのう|গতকাল|yesterday
+あさ|সকাল|morning
+ひる|দুপুর|noon
+ばん|সন্ধ্যা, রাত|evening
+よる|রাত|night
+まいにち|প্রতিদিন|every day
+こんしゅう|এই সপ্তাহ|this week
+らいしゅう|আগামী সপ্তাহ|next week
+せんしゅう|গত সপ্তাহ|last week
+ことし|এই বছর|this year
+げつようび|সোমবার|Monday
+かようび|মঙ্গলবার|Tuesday
+すいようび|বুধবার|Wednesday
+もくようび|বৃহস্পতিবার|Thursday
+きんようび|শুক্রবার|Friday
+どようび|শনিবার|Saturday
+にちようび|রবিবার|Sunday
+ここ|এখানে|here
+そこ|সেখানে|there
+あそこ|ওখানে|over there
+どこ|কোথায়|where
+うえ|উপরে|above
+した|নিচে|below
+なか|ভেতরে|inside
+そと|বাইরে|outside
+まえ|সামনে|front
+うしろ|পেছনে|behind
+みぎ|ডান|right
+ひだり|বাম|left
+となり|পাশে|next to
+へや|ঘর|room
+トイレ|টয়লেট|toilet
+だいどころ|রান্নাঘর|kitchen
+びょういん|হাসপাতাল|hospital
+ぎんこう|ব্যাংক|bank
+ゆうびんきょく|ডাকঘর|post office
+としょかん|গ্রন্থাগার|library
+こうえん|পার্ক|park
+みせ|দোকান|shop
+レストラン|রেস্তোরাঁ|restaurant
+スーパー|সুপারমার্কেট|supermarket
+くに|দেশ|country
+まち|শহর|town
+みち|রাস্তা|road
+くるま|গাড়ি|car
+じてんしゃ|সাইকেল|bicycle
+バス|বাস|bus
+タクシー|ট্যাক্সি|taxi
+ひこうき|উড়োজাহাজ|airplane
+ちかてつ|পাতাল রেল|subway
+パン|রুটি|bread
+たまご|ডিম|egg
+にく|মাংস|meat
+さかな|মাছ|fish
+やさい|সবজি|vegetable
+くだもの|ফল|fruit
+りんご|আপেল|apple
+ぎゅうにゅう|দুধ|milk
+おちゃ|চা|tea
+コーヒー|কফি|coffee
+しお|লবণ|salt
+さとう|চিনি|sugar
+あさごはん|সকালের খাবার|breakfast
+ひるごはん|দুপুরের খাবার|lunch
+ばんごはん|রাতের খাবার|dinner
+つくえ|টেবিল (পড়ার)|desk
+いす|চেয়ার|chair
+ドア|দরজা|door
+まど|জানালা|window
+でんわ|ফোন|telephone
+とけい|ঘড়ি|clock
+かばん|ব্যাগ|bag
+くつ|জুতা|shoes
+ふく|পোশাক|clothes
+かさ|ছাতা|umbrella
+かぎ|চাবি|key
+おかね|টাকা|money
+じしょ|অভিধান|dictionary
+しんぶん|খবরের কাগজ|newspaper
+てがみ|চিঠি|letter
+えんぴつ|পেন্সিল|pencil
+ペン|কলম|pen
+ノート|খাতা|notebook
+しゃしん|ছবি, ফটো|photo
+えいが|সিনেমা|movie
+おんがく|গান, সংগীত|music
+あたま|মাথা|head
+かお|মুখমণ্ডল|face
+め|চোখ|eye
+みみ|কান|ear
+はな|নাক, ফুল|nose, flower
+くち|মুখ|mouth
+て|হাত|hand
+あし|পা|foot
+てんき|আবহাওয়া|weather
+あめ|বৃষ্টি|rain
+ゆき|তুষার|snow
+そら|আকাশ|sky
+やま|পাহাড়|mountain
+かわ|নদী|river
+うみ|সমুদ্র|sea
+き|গাছ|tree
+いぬ|কুকুর|dog
+ねこ|বিড়াল|cat
+とり|পাখি|bird
+はる|বসন্ত|spring
+なつ|গ্রীষ্ম|summer
+あき|শরৎ|autumn
+ふゆ|শীত|winter
+あか|লাল|red
+あお|নীল|blue
+しろ|সাদা|white
+くろ|কালো|black
+きいろ|হলুদ|yellow
+ちいさい|ছোট|small
+たかい|উঁচু, দামি|high, expensive
+やすい|সস্তা|cheap
+ひくい|নিচু|low
+あたらしい|নতুন|new
+ふるい|পুরনো|old
+いい|ভালো|good
+わるい|খারাপ|bad
+あつい|গরম|hot
+さむい|ঠান্ডা (আবহাওয়া)|cold
+つめたい|ঠান্ডা (জিনিস)|cold to touch
+ながい|লম্বা|long
+みじかい|খাটো|short
+おもい|ভারী|heavy
+かるい|হালকা|light
+はやい|দ্রুত|fast
+おそい|ধীর|slow
+おいしい|সুস্বাদু|tasty
+むずかしい|কঠিন|difficult
+やさしい|সহজ, দয়ালু|easy, kind
+たのしい|আনন্দের|fun
+おもしろい|মজার|interesting
+いそがしい|ব্যস্ত|busy
+きれい|সুন্দর, পরিষ্কার|pretty, clean
+しずか|শান্ত|quiet
+にぎやか|জমজমাট|lively
+げんき|সুস্থ, চাঙ্গা|well
+べんり|সুবিধাজনক|convenient
+すき|পছন্দ|liked
+きらい|অপছন্দ|disliked
+じょうず|দক্ষ|skillful
+へた|অদক্ষ|unskillful
+かう|কেনা|to buy
+きく|শোনা|to hear
+はなす|কথা বলা|to speak
+よむ|পড়া|to read
+かく|লেখা|to write
+いう|বলা|to say
+あう|দেখা করা|to meet
+まつ|অপেক্ষা করা|to wait
+たつ|দাঁড়ানো|to stand
+すわる|বসা|to sit
+あるく|হাঁটা|to walk
+はしる|দৌড়ানো|to run
+およぐ|সাঁতার কাটা|to swim
+あそぶ|খেলা|to play
+やすむ|বিশ্রাম নেওয়া|to rest
+はたらく|কাজ করা|to work
+つくる|বানানো|to make
+つかう|ব্যবহার করা|to use
+もつ|ধরা, বহন করা|to hold
+とる|নেওয়া|to take
+かえる|ফেরা|to return
+はいる|ঢোকা|to enter
+でる|বের হওয়া|to exit
+おきる|ঘুম থেকে ওঠা|to get up
+ねる|ঘুমানো|to sleep
+あける|খোলা|to open
+しめる|বন্ধ করা|to close
+おしえる|শেখানো|to teach
+ならう|শেখা|to learn
+わかる|বোঝা|to understand
+ある|থাকা (জড় বস্তু)|to exist (thing)
+いる|থাকা (প্রাণী)|to exist (living)
+する|করা|to do
+べんきょうする|পড়াশোনা করা|to study
+なに|কী|what
+だれ|কে|who
+いつ|কখন|when
+どうして|কেন|why
+いくら|দাম কত|how much
+いくつ|কয়টা|how many
+とても|খুব|very
+すこし|একটু|a little
+たくさん|অনেক|a lot
+いつも|সবসময়|always
+ときどき|মাঝে মাঝে|sometimes
+もう|ইতিমধ্যে|already
+まだ|এখনও|still, yet
+ありがとう|ধন্যবাদ|thank you
+すみません|মাফ করবেন|excuse me
+おはよう|সুপ্রভাত|good morning
+こんにちは|শুভ দিন|hello
+こんばんは|শুভ সন্ধ্যা|good evening
+さようなら|বিদায়|goodbye
+ぜんぶ|সব|all
+はんぶん|অর্ধেক|half
+ひとつ|একটা|one thing
+ふたつ|দুইটা|two things
+みっつ|তিনটা|three things
+よっつ|চারটা|four things
+いつつ|পাঁচটা|five things
+むっつ|ছয়টা|six things
+ななつ|সাতটা|seven things
+やっつ|আটটা|eight things
+ここのつ|নয়টা|nine things
+とお|দশটা|ten things
+ひとり|একজন|one person
+ふたり|দুইজন|two people
+ついたち|মাসের ১ তারিখ|first day of month
+はつか|মাসের ২০ তারিখ|twentieth
+たんじょうび|জন্মদিন|birthday
+やすみ|ছুটি|holiday, rest
+なつやすみ|গ্রীষ্মের ছুটি|summer vacation
+ごぜん|পূর্বাহ্ন|a.m.
+ごご|অপরাহ্ন|p.m.
+ゆうがた|বিকেল|evening
+こんばん|আজ রাত|tonight
+けさ|আজ সকাল|this morning
+おととい|গত পরশু|day before yesterday
+あさって|আগামী পরশু|day after tomorrow
+こんげつ|এই মাস|this month
+らいげつ|আগামী মাস|next month
+せんげつ|গত মাস|last month
+らいねん|আগামী বছর|next year
+きょねん|গত বছর|last year
+これ|এটা|this
+それ|সেটা|that
+あれ|ওটা|that over there
+どれ|কোনটা|which one
+こちら|এদিকে, ইনি|this way
+そちら|সেদিকে|that way
+あちら|ওদিকে|over that way
+どちら|কোন দিকে|which way
+いりぐち|প্রবেশপথ|entrance
+でぐち|বের হওয়ার পথ|exit
+かいだん|সিঁড়ি|stairs
+げんかん|সদর দরজা|entryway
+にわ|বাগান|garden
+おふろ|গোসলখানা|bath
+れいぞうこ|ফ্রিজ|refrigerator
+ベッド|বিছানা|bed
+テーブル|টেবিল|table
+テレビ|টেলিভিশন|television
+ラジオ|রেডিও|radio
+カメラ|ক্যামেরা|camera
+パソコン|কম্পিউটার|computer
+さいふ|মানিব্যাগ|wallet
+めがね|চশমা|glasses
+ぼうし|টুপি|hat
+シャツ|শার্ট|shirt
+ズボン|প্যান্ট|trousers
+スカート|স্কার্ট|skirt
+くつした|মোজা|socks
+うわぎ|জ্যাকেট|jacket
+セーター|সোয়েটার|sweater
+ネクタイ|টাই|necktie
+はし|চপস্টিক, সেতু|chopsticks, bridge
+スプーン|চামচ|spoon
+フォーク|কাঁটাচামচ|fork
+ナイフ|ছুরি|knife
+さら|থালা|plate
+ちゃわん|বাটি|rice bowl
+コップ|গ্লাস|glass
+カップ|কাপ|cup
+おさけ|মদ জাতীয় পানীয়|alcohol
+りょうり|রান্না|cooking
+おかし|মিষ্টি নাশতা|sweets
+あめ|ক্যান্ডি, বৃষ্টি|candy, rain
+しょうゆ|সয়া সস|soy sauce
+バター|মাখন|butter
+こうちゃ|রং চা|black tea
+ぶたにく|শূকরের মাংস|pork
+ぎゅうにく|গরুর মাংস|beef
+とりにく|মুরগির মাংস|chicken
+くすり|ওষুধ|medicine
+びょうき|অসুখ|illness
+かぜ|সর্দি, বাতাস|cold, wind
+おなか|পেট|stomach
+は|দাঁত|tooth
+こえ|কণ্ঠস্বর|voice
+からだ|শরীর|body
+こうばん|পুলিশ বক্স|police box
+たいしかん|দূতাবাস|embassy
+きっさてん|ক্যাফে|coffee shop
+しょくどう|খাবার ঘর|dining hall
+デパート|ডিপার্টমেন্ট স্টোর|department store
+ホテル|হোটেল|hotel
+アパート|ফ্ল্যাট|apartment
+えいがかん|সিনেমা হল|cinema
+やおや|সবজির দোকান|greengrocer
+こうさてん|চৌরাস্তা|intersection
+かど|কোণা|corner
+きっぷ|টিকিট|ticket
+きって|ডাকটিকিট|stamp
+ふうとう|খাম|envelope
+はがき|পোস্টকার্ড|postcard
+ざっし|ম্যাগাজিন|magazine
+じびき|অভিধান|dictionary
+かみ|কাগজ, চুল|paper, hair
+まんねんひつ|ফাউন্টেন পেন|fountain pen
+ボールペン|বলপেন|ballpoint pen
+しゅくだい|বাড়ির কাজ|homework
+しつもん|প্রশ্ন|question
+こたえ|উত্তর|answer
+もんだい|সমস্যা, প্রশ্ন|problem
+じゅぎょう|ক্লাস|lesson
+きょうしつ|শ্রেণিকক্ষ|classroom
+だいがく|বিশ্ববিদ্যালয়|university
+りゅうがくせい|বিদেশি ছাত্র|international student
+かんじ|কাঞ্জি|kanji
+ことば|শব্দ, ভাষা|word
+ぶんしょう|লেখা, রচনা|sentence, text
+えいご|ইংরেজি ভাষা|English
+にほんご|জাপানি ভাষা|Japanese
+がいこく|বিদেশ|foreign country
+がいこくじん|বিদেশি|foreigner
+いぬ|কুকুর|dog
+どうぶつ|প্রাণী|animal
+はれ|রোদেলা|sunny
+くもり|মেঘলা|cloudy
+いけ|পুকুর|pond
+きた|উত্তর|north
+みなみ|দক্ষিণ|south
+ひがし|পূর্ব|east
+にし|পশ্চিম|west
+みどり|সবুজ|green
+ちゃいろ|বাদামি|brown
+あつい|গরম, মোটা|hot, thick
+うすい|পাতলা|thin
+ふとい|মোটা|fat, thick
+ほそい|চিকন|slender
+ひろい|প্রশস্ত|wide
+せまい|সরু|narrow
+とおい|দূরে|far
+ちかい|কাছে|near
+あかるい|উজ্জ্বল|bright
+くらい|অন্ধকার|dark
+つよい|শক্তিশালী|strong
+よわい|দুর্বল|weak
+あまい|মিষ্টি|sweet
+からい|ঝাল|spicy
+まずい|বিস্বাদ|bad tasting
+かわいい|মিষ্টি দেখতে|cute
+あぶない|বিপজ্জনক|dangerous
+いたい|ব্যথা|painful
+ほしい|চাই|wanted
+わかい|তরুণ|young
+たいせつ|গুরুত্বপূর্ণ|important
+たいへん|কষ্টকর|tough
+ゆうめい|বিখ্যাত|famous
+しんせつ|দয়ালু|kind
+ひま|অবসর|free time
+じょうぶ|মজবুত|sturdy
+りっぱ|চমৎকার|splendid
+いろいろ|নানা রকম|various
+あびる|গায়ে ঢালা|to bathe
+あらう|ধোয়া|to wash
+いれる|ভেতরে রাখা|to put in
+うたう|গান গাওয়া|to sing
+うる|বিক্রি করা|to sell
+おく|রাখা|to put
+おす|চাপ দেওয়া|to push
+ひく|টানা|to pull
+おぼえる|মনে রাখা|to memorize
+わすれる|ভুলে যাওয়া|to forget
+おりる|নামা|to get off
+のる|চড়া|to ride
+かす|ধার দেওয়া|to lend
+かりる|ধার নেওয়া|to borrow
+かぶる|মাথায় পরা|to wear on head
+きる|পরা, কাটা|to wear, cut
+はく|পায়ে পরা|to wear on legs
+ぬぐ|খোলা (পোশাক)|to take off
+けす|নিভানো, মোছা|to turn off, erase
+つける|জ্বালানো|to turn on
+こまる|বিপদে পড়া|to be troubled
+さく|ফোটা|to bloom
+さす|মেলে ধরা|to hold up umbrella
+しぬ|মারা যাওয়া|to die
+しる|জানা|to know
+すう|টানা, শ্বাস নেওয়া|to inhale
+すむ|বাস করা|to live in
+たのむ|অনুরোধ করা|to request
+ちがう|ভিন্ন হওয়া|to differ
+つかれる|ক্লান্ত হওয়া|to get tired
+つく|পৌঁছানো|to arrive
+つとめる|চাকরি করা|to be employed
+でかける|বাইরে যাওয়া|to go out
+とぶ|ওড়া|to fly
+とまる|থামা|to stop
+ならぶ|সারিতে দাঁড়ানো|to line up
+ならべる|সাজানো|to arrange
+なる|হওয়া|to become
+のぼる|ওপরে ওঠা|to climb
+はる|সাঁটা|to stick
+はれる|আকাশ পরিষ্কার হওয়া|to clear up
+ふる|পড়া (বৃষ্টি)|to fall
+ふく|বাতাস বয়া|to blow
+まがる|বাঁক নেওয়া|to turn
+みがく|ঘষে পরিষ্কার করা|to brush
+みせる|দেখানো|to show
+よぶ|ডাকা|to call
+わたる|পার হওয়া|to cross
+わたす|হাতে দেওয়া|to hand over
+かえす|ফেরত দেওয়া|to return a thing
+せんたくする|কাপড় ধোয়া|to do laundry
+そうじする|পরিষ্কার করা|to clean
+さんぽする|হাঁটতে বের হওয়া|to stroll
+りょこうする|ভ্রমণ করা|to travel
+けっこんする|বিয়ে করা|to marry
+れんしゅうする|অনুশীলন করা|to practice
+あいさつ|সম্ভাষণ|greeting
+はじめまして|প্রথম পরিচয়ে অভিবাদন|nice to meet you
+よろしく|ভালো সম্পর্ক কামনা|please treat me well
+おやすみなさい|শুভরাত্রি|good night
+いってきます|যাচ্ছি (বাড়ি থেকে)|I'm leaving
+いってらっしゃい|ভালোভাবে যান|see you off
+ただいま|ফিরে এলাম|I'm home
+おかえりなさい|স্বাগতম (বাড়িতে)|welcome home
+いただきます|খাওয়া শুরুর সম্ভাষণ|said before meals
+ごちそうさま|খাওয়া শেষের সম্ভাষণ|said after meals
+しつれいします|মাফ করবেন, আসি|excuse me
+ごめんなさい|দুঃখিত|I am sorry
+どうぞ|নিন, আসুন|please, here you are
+どうも|ধন্যবাদ|thanks
+もしもし|হ্যালো (ফোনে)|hello on phone
+おねがいします|অনুরোধ করছি|please
+いいえ|না|no
+はい|হ্যাঁ|yes
+ええ|হ্যাঁ (নরম)|yes
+じゃあ|তাহলে|well then
+でも|কিন্তু|but
+しかし|তবে|however
+そして|এবং তারপর|and then
+それから|তার পরে|after that
+だから|তাই|so
+また|আবার|again
+もっと|আরও|more
+いちばん|সবচেয়ে|the most
+ちょっと|একটু|a bit
+よく|প্রায়ই, ভালোভাবে|often, well
+あまり|তেমন না|not very
+ぜんぜん|একেবারেই না|not at all
+すぐ|এখনই|soon
+ゆっくり|ধীরে|slowly
+まっすぐ|সোজা|straight
+だんだん|ধীরে ধীরে|gradually
+いっしょに|একসাথে|together
+はじめて|প্রথমবার|for the first time
+たぶん|সম্ভবত|probably
+ほんとうに|সত্যিই|really
+どう|কেমন|how
+どんな|কী ধরনের|what kind
+どの|কোন|which
+なぜ|কেন|why
+いくつか|কয়েকটা|several
+なんじ|কয়টা বাজে|what time
+なんにち|কত তারিখ|what day
+なんにん|কতজন|how many people
+いちがつ|জানুয়ারি|January
+にがつ|ফেব্রুয়ারি|February
+さんがつ|মার্চ|March
+しがつ|এপ্রিল|April
+ごがつ|মে|May
+ろくがつ|জুন|June
+しちがつ|জুলাই|July
+はちがつ|আগস্ট|August
+くがつ|সেপ্টেম্বর|September
+じゅうがつ|অক্টোবর|October
+じゅういちがつ|নভেম্বর|November
+じゅうにがつ|ডিসেম্বর|December
+ふつか|২ তারিখ|second day
+みっか|৩ তারিখ|third day
+よっか|৪ তারিখ|fourth day
+いつか|৫ তারিখ|fifth day
+むいか|৬ তারিখ|sixth day
+なのか|৭ তারিখ|seventh day
+ようか|৮ তারিখ|eighth day
+ここのか|৯ তারিখ|ninth day
+とおか|১০ তারিখ|tenth day
+じかん|সময়, ঘণ্টা|time, hours
+ごろ|আনুমানিক সময়|around
+はん|সাড়ে|half past
+まいあさ|প্রতি সকাল|every morning
+まいばん|প্রতি রাত|every night
+まいしゅう|প্রতি সপ্তাহ|every week
+まいつき|প্রতি মাস|every month
+まいとし|প্রতি বছর|every year
+しゅうまつ|সপ্তাহান্ত|weekend
+たてもの|ভবন|building
+ビル|দালান|office building
+エレベーター|লিফট|elevator
+エスカレーター|চলন্ত সিঁড়ি|escalator
+コンビニ|কনভিনিয়েন্স স্টোর|convenience store
+ほんや|বইয়ের দোকান|bookstore
+はなや|ফুলের দোকান|flower shop
+パンや|রুটির দোকান|bakery
+びじゅつかん|শিল্প জাদুঘর|art museum
+どうぶつえん|চিড়িয়াখানা|zoo
+こうじょう|কারখানা|factory
+じむしょ|অফিস ঘর|office
+かいぎ|মিটিং|meeting
+しごと|কাজ|work
+アルバイト|খণ্ডকালীন কাজ|part-time job
+きゅうりょう|বেতন|salary
+しゃちょう|কোম্পানি প্রধান|company president
+てんいん|দোকান কর্মী|shop clerk
+けいかん|পুলিশ|police officer
+うんてんしゅ|চালক|driver
+かしゅ|গায়ক|singer
+がか|চিত্রশিল্পী|painter
+さくぶん|রচনা|composition
+てんすう|নম্বর, স্কোর|score
+しけん|পরীক্ষা|exam
+テスト|টেস্ট|test
+れい|উদাহরণ|example
+いみ|অর্থ|meaning
+はなし|কথা, গল্প|talk, story
+こくばん|ব্ল্যাকবোর্ড|blackboard
+けしゴム|ইরেজার|eraser
+はさみ|কাঁচি|scissors
+ものさし|স্কেল|ruler
+ほんだな|বইয়ের তাক|bookshelf
+たんす|আলমারি|chest of drawers
+カレンダー|ক্যালেন্ডার|calendar
+ストーブ|হিটার|heater
+エアコン|এসি|air conditioner
+でんき|বিদ্যুৎ, বাতি|electricity, light
+ガス|গ্যাস|gas
+せっけん|সাবান|soap
+タオル|তোয়ালে|towel
+はブラシ|টুথব্রাশ|toothbrush
+シャワー|শাওয়ার|shower
+せんたくき|ওয়াশিং মেশিন|washing machine
+そうじき|ভ্যাকুয়াম ক্লিনার|vacuum cleaner
+ごみ|আবর্জনা|rubbish
+はこ|বাক্স|box
+ふくろ|থলে|bag, sack
+びん|বোতল|bottle
+かん|ক্যান|can
+もの|জিনিস|thing
+にもつ|মালপত্র|luggage
+おみやげ|উপহার (ভ্রমণের)|souvenir
+プレゼント|উপহার|present
+はなみ|ফুল দেখার উৎসব|blossom viewing
+まつり|উৎসব|festival
+パーティー|পার্টি|party
+りょこう|ভ্রমণ|travel
+さんぽ|পায়চারি|walk
+かいもの|কেনাকাটা|shopping
+そうじ|পরিষ্কার|cleaning
+せんたく|কাপড় ধোয়া|laundry
+べんきょう|পড়াশোনা|study
+れんしゅう|অনুশীলন|practice
+スポーツ|খেলাধুলা|sports
+サッカー|ফুটবল|soccer
+やきゅう|বেসবল|baseball
+テニス|টেনিস|tennis
+すいえい|সাঁতার|swimming
+うた|গান|song
+え|ছবি (আঁকা)|picture
+ギター|গিটার|guitar
+ピアノ|পিয়ানো|piano
+ゲーム|গেম|game
+しゅみ|শখ|hobby
+カレー|কারি|curry
+すし|সুশি|sushi
+てんぷら|টেম্পুরা|tempura
+ラーメン|রামেন|ramen
+うどん|উদোন নুডলস|udon
+そば|সোবা নুডলস|soba
+みそしる|মিসো স্যুপ|miso soup
+サラダ|সালাদ|salad
+スープ|স্যুপ|soup
+ケーキ|কেক|cake
+アイスクリーム|আইসক্রিম|ice cream
+ジュース|জুস|juice
+みかん|কমলা|mandarin
+バナナ|কলা|banana
+いちご|স্ট্রবেরি|strawberry
+ぶどう|আঙুর|grapes
+すいか|তরমুজ|watermelon
+じゃがいも|আলু|potato
+たまねぎ|পেঁয়াজ|onion
+にんじん|গাজর|carrot
+トマト|টমেটো|tomato
+こめ|চাল|rice grain
+あぶら|তেল|oil
+こしょう|গোলমরিচ|pepper
+りょうしん|বাবা-মা|parents
+きょうだい|ভাইবোন|siblings
+そふ|দাদা, নানা|grandfather
+そぼ|দাদি, নানি|grandmother
+おじいさん|দাদু|grandfather
+おばあさん|দিদা|grandmother
+おじさん|চাচা, মামা|uncle
+おばさん|খালা, ফুফু|aunt
+おくさん|(অন্যের) স্ত্রী|wife
+ごしゅじん|(অন্যের) স্বামী|husband
+むすこ|ছেলে (পুত্র)|son
+むすめ|মেয়ে (কন্যা)|daughter
+あかちゃん|শিশু|baby
+みなさん|সবাই|everyone
+じぶん|নিজে|oneself
+かた|ব্যক্তি (সম্মানসূচক), কাঁধ|person, shoulder
+うで|বাহু|arm
+ゆび|আঙুল|finger
+ひざ|হাঁটু|knee
+せ|পিঠ, উচ্চতা|back, height
+くび|ঘাড়|neck
+むね|বুক|chest
+ねつ|জ্বর|fever
+せき|কাশি|cough
+けが|আঘাত|injury
+にゅういん|হাসপাতালে ভর্তি|hospitalization
+つき|চাঁদ|moon
+ほし|তারা|star
+たいよう|সূর্য|sun
+くも|মেঘ|cloud
+かぜ|বাতাস|wind
+たいふう|টাইফুন|typhoon
+じしん|ভূমিকম্প|earthquake
+はやし|ছোট বন|woods
+もり|বন|forest
+しま|দ্বীপ|island
+いし|পাথর|stone
+くさ|ঘাস|grass
+は|পাতা|leaf
+うま|ঘোড়া|horse
+うし|গরু|cow
+ぶた|শূকর|pig
+さる|বানর|monkey
+ぞう|হাতি|elephant
+むし|পোকা|insect
+あつまる|জড়ো হওয়া|to gather
+いそぐ|তাড়াহুড়ো করা|to hurry
+おどる|নাচা|to dance
+おわる|শেষ হওয়া|to end
+はじまる|শুরু হওয়া|to begin
+はじめる|শুরু করা|to start
+かんがえる|চিন্তা করা|to think
+おもう|মনে করা|to think, feel
+きめる|ঠিক করা|to decide
+こたえる|উত্তর দেওয়া|to answer
+しらべる|খোঁজ করা|to look up
+つたえる|জানানো|to convey
+てつだう|সাহায্য করা|to help
+とどける|পৌঁছে দেওয়া|to deliver
+なおす|মেরামত করা|to repair
+なくす|হারিয়ে ফেলা|to lose
+ひろう|কুড়ানো|to pick up
+すてる|ফেলে দেওয়া|to throw away
+わらう|হাসা|to laugh
+なく|কাঁদা|to cry
+おこる|রাগ করা|to get angry
+よろこぶ|খুশি হওয়া|to be glad
+おくる|পাঠানো|to send
+もらう|পাওয়া|to receive
+あげる|দেওয়া|to give
+くれる|(আমাকে) দেওয়া|to give me
+きがえる|পোশাক বদলানো|to change clothes
+のりかえる|গাড়ি বদলানো|to transfer
+でんわする|ফোন করা|to telephone
+りょうりする|রান্না করা|to cook
+かいものする|কেনাকাটা করা|to shop
+しょくじする|খাবার খাওয়া|to dine
+うんてんする|গাড়ি চালানো|to drive
+よやくする|বুকিং দেওয়া|to reserve
+しつもんする|প্রশ্ন করা|to ask
+せつめいする|ব্যাখ্যা করা|to explain
+しょうかいする|পরিচয় করানো|to introduce
+あんないする|পথ দেখানো|to guide
+ざんねん|আফসোসের|regrettable
+だいじょうぶ|ঠিক আছে|all right
+かんたん|সহজ|simple
+ふべん|অসুবিধাজনক|inconvenient
+じゆう|স্বাধীন|free
+あんぜん|নিরাপদ|safe
+まじめ|আন্তরিক|serious
+にがい|তেতো|bitter
+すっぱい|টক|sour
+しょっぱい|নোনতা|salty
+ぬるい|কুসুম গরম|lukewarm
+すずしい|হালকা ঠান্ডা|cool
+あたたかい|উষ্ণ|warm
+うれしい|খুশি|happy
+かなしい|দুঃখী|sad
+さびしい|একাকী|lonely
+こわい|ভয়ের|scary
+ねむい|ঘুম পাচ্ছে|sleepy
+きたない|নোংরা|dirty
+うるさい|কোলাহলপূর্ণ|noisy
+まるい|গোল|round
+しかくい|চারকোনা|square
+わかりやすい|সহজবোধ্য|easy to understand`,GX=`これ・それ・あれ|এটা, সেটা, ওটা|これ নিজের কাছের জিনিস, それ শ্রোতার কাছের, あれ দুজনের থেকেই দূরের। প্রশ্নে どれ (কোনটা)।|これ / それ / あれ + は + বিশেষ্য + です|これは ほんです。|これわ ほんです|এটা বই।|あれは なんですか。|あれわ なんですか|ওটা কী?
+この・その・あの|এই, সেই, ওই|এগুলো একা বসে না, পরে অবশ্যই বিশেষ্য থাকবে।|この + বিশেষ্য|この かさは わたしのです。|この かさわ わたしのです|এই ছাতাটা আমার।|あの ひとは だれですか。|あの ひとわ だれですか|ওই লোকটা কে?
+ここ・そこ・あそこ|জায়গা বোঝানো|ここ এখানে, そこ সেখানে, あそこ ওখানে, どこ কোথায়।|জায়গা + は + どこ + ですか|トイレは どこですか。|といれわ どこですか|টয়লেট কোথায়?|えきは あそこです。|えきわ あそこです|স্টেশন ওখানে।
+〜も|"ও" বোঝাতে|"আমিও", "এটাও" বলতে も বসে। は বা を-এর জায়গায় বসে।|বিশেষ্য + も|わたしも がくせいです。|わたしも がくせいです|আমিও ছাত্র।|これも ください。|これも ください|এটাও দিন।
+A と B|"এবং", "সাথে"|দুটো বিশেষ্য জুড়তে と। মানুষের পরে বসলে "তার সাথে"।|A + と + B|パンと たまごを たべます。|ぱんと たまごお たべます|রুটি আর ডিম খাই।|ともだちと いきます。|ともだちと いきます|বন্ধুর সাথে যাই।
+(জায়গা) で|কোথায় কাজটা হচ্ছে|কোনো কাজ যে জায়গায় হয় তার পরে で।|জায়গা + で + কাজ|いえで べんきょうします。|いえで べんきょうします|বাড়িতে পড়ি।|みせで パンを かいます。|みせで ぱんお かいます|দোকানে রুটি কিনি।
+〜から 〜まで|থেকে ... পর্যন্ত|সময় ও জায়গা দুটোর জন্যই ব্যবহার হয়।|শুরু + から + শেষ + まで|くじから ごじまで はたらきます。|くじから ごじまで はたらきます|নয়টা থেকে পাঁচটা পর্যন্ত কাজ করি।|いえから えきまで あるきます。|いえから えきまで あるきます|বাড়ি থেকে স্টেশন পর্যন্ত হাঁটি।
+〜が あります・います|কিছু আছে|জড় বস্তুর জন্য あります, মানুষ ও প্রাণীর জন্য います।|জায়গা + に + বিষয় + が + あります / います|つくえの うえに ほんが あります。|つくえの うえに ほんが あります|টেবিলের উপর বই আছে।|へやに ねこが います。|へやに ねこが います|ঘরে বিড়াল আছে।
+〜ました・ませんでした|অতীত কাল|করেছি = ました, করিনি = ませんでした।|ক্রিয়া + ました / ませんでした|きのう えいがを みました。|きのう えいがお みました|গতকাল সিনেমা দেখেছি।|あさごはんを たべませんでした。|あさごはんお たべませんでした|সকালের খাবার খাইনি।
+〜ませんか|ভদ্র আমন্ত্রণ|"করবেন নাকি?" বলে কাউকে ডাকা।|ক্রিয়া + ませんか|おちゃを のみませんか。|おちゃお のみませんか|চা খাবেন?|いっしょに いきませんか。|いっしょに いきませんか|একসাথে যাবেন?
+〜ましょう|চলুন করি|প্রস্তাব দেওয়া বা রাজি হওয়া।|ক্রিয়া + ましょう|いきましょう。|いきましょう|চলুন যাই।|すこし やすみましょう。|すこし やすみましょう|একটু বিশ্রাম নিই।
+〜たいです|করতে চাই|ます বাদ দিয়ে たいです যোগ করুন।|ক্রিয়ার ます-রূপ − ます + たいです|にほんに いきたいです。|にほんに いきたいです|জাপানে যেতে চাই।|みずが のみたいです。|みずが のみたいです|পানি খেতে চাই।
+〜てください|অনুগ্রহ করে করুন|ক্রিয়ার て-রূপের সাথে ください। たべる → たべて, よむ → よんで, かく → かいて।|ক্রিয়ার て-রূপ + ください|まってください。|まってください|একটু অপেক্ষা করুন।|ここに なまえを かいてください。|ここに なまえお かいてください|এখানে নাম লিখুন।
+〜ています|এখন চলছে|চলমান কাজ বা বর্তমান অবস্থা।|ক্রিয়ার て-রূপ + います|いま ほんを よんでいます。|いま ほんお よんでいます|এখন বই পড়ছি।|あめが ふっています。|あめが ふっています|বৃষ্টি হচ্ছে।
+〜てもいいです|অনুমতি|"করতে পারেন"। প্রশ্ন করলে অনুমতি চাওয়া হয়।|ক্রিয়ার て-রূপ + もいいです|しゃしんを とってもいいですか。|しゃしんお とってもいいですか|ছবি তুলতে পারি?|ここに すわってもいいです。|ここに すわってもいいです|এখানে বসতে পারেন।
+〜てはいけません|নিষেধ|"করা যাবে না"। て は এখানে "তে ওয়া" পড়া হয়।|ক্রিয়ার て-রূপ + はいけません|ここで たべてはいけません。|ここで たべてわいけません|এখানে খাওয়া যাবে না।|はいってはいけません。|はいってわいけません|ঢোকা নিষেধ।
+い-বিশেষণ|い দিয়ে শেষ হওয়া বিশেষণ|"না" বলতে い বাদ দিয়ে くないです, অতীতে かったです।|বিশেষণ + です / 〜くないです / 〜かったです|この ほんは おもしろいです。|この ほんわ おもしろいです|এই বইটা মজার।|きのうは さむくなかったです。|きのうわ さむくなかったです|গতকাল ঠান্ডা ছিল না।
+な-বিশেষণ|な-বিশেষণ|বিশেষ্যের আগে বসলে な লাগে।|বিশেষণ + な + বিশেষ্য|しずかな まちです。|しずかな まちです|শান্ত শহর।|この へやは きれいです。|この へやわ きれいです|এই ঘরটা পরিষ্কার।
+〜が すきです|পছন্দ করা|পছন্দের জিনিসের পরে を নয়, が বসে।|বিষয় + が + すきです|ねこが すきです。|ねこが すきです|বিড়াল পছন্দ করি।|さかなは すきではありません。|さかなわ すきでわありません|মাছ পছন্দ করি না।
+〜から (কারণ)|যেহেতু, তাই|কারণটা আগে বলে তার পরে から।|কারণ + から + ফল|あついですから、みずを のみます。|あついですから みずお のみます|গরম, তাই পানি খাই।|いそがしいですから、いきません。|いそがしいですから いきません|ব্যস্ত, তাই যাব না।
+A より B のほうが|তুলনা|"A-র চেয়ে B বেশি"।|A + より + B + のほうが + বিশেষণ|バスより でんしゃのほうが はやいです。|ばすより でんしゃのほうが はやいです|বাসের চেয়ে ট্রেন দ্রুত।|なつより ふゆのほうが すきです。|なつより ふゆのほうが すきです|গ্রীষ্মের চেয়ে শীত বেশি পছন্দ।
+〜ないでください|করবেন না|অনুরোধ করে নিষেধ করা।|ক্রিয়ার ない-রূপ + でください|ここで しゃしんを とらないでください。|ここで しゃしんお とらないでください|এখানে ছবি তুলবেন না।|わすれないでください。|わすれないでください|ভুলবেন না।
+〜まえに|আগে|একটা কাজের আগে আরেকটা কাজ।|ক্রিয়ার অভিধান-রূপ + まえに|ねるまえに ほんを よみます。|ねるまえに ほんお よみます|ঘুমানোর আগে বই পড়ি।|しょくじの まえに てを あらいます。|しょくじの まえに てお あらいます|খাওয়ার আগে হাত ধুই।
+〜てから|করার পরে|প্রথম কাজ শেষ করে পরের কাজ।|ক্রিয়ার て-রূপ + から|べんきょうしてから ねます。|べんきょうしてから ねます|পড়ে তারপর ঘুমাই।|てを あらってから たべます。|てお あらってから たべます|হাত ধুয়ে তারপর খাই।
+〜たり 〜たり します|নানা কাজের উদাহরণ|কয়েকটা কাজ উদাহরণ হিসেবে বলা।|ক্রিয়ার た-রূপ + り + た-রূপ + り + します|ほんを よんだり、えいがを みたりします。|ほんお よんだり えいがお みたりします|বই পড়ি, সিনেমা দেখি, এসব করি।|そうじしたり、せんたくしたりしました。|そうじしたり せんたくしたりしました|পরিষ্কার, কাপড় ধোয়া এসব করেছি।
+〜たことが あります|অভিজ্ঞতা|আগে কখনও করেছেন কিনা।|ক্রিয়ার た-রূপ + ことが あります|にほんに いったことが あります。|にほんに いったことが あります|আমি জাপানে গিয়েছি (অভিজ্ঞতা আছে)।|すしを たべたことが ありません。|すしお たべたことが ありません|কখনও সুশি খাইনি।
+〜ことが できます|পারা|কোনো কাজ করার ক্ষমতা।|ক্রিয়ার অভিধান-রূপ + ことが できます|かんじを よむことが できます。|かんじお よむことが できます|আমি কাঞ্জি পড়তে পারি।|およぐことが できません。|およぐことが できません|সাঁতার কাটতে পারি না।
+〜つもりです|ইচ্ছা বা পরিকল্পনা|ভবিষ্যতে কী করার ইচ্ছা।|ক্রিয়ার অভিধান-রূপ + つもりです|らいねん にほんに いくつもりです。|らいねん にほんに いくつもりです|আগামী বছর জাপানে যাওয়ার ইচ্ছা।|きょうは でかけないつもりです。|きょうわ でかけないつもりです|আজ বের হব না ভাবছি।
+〜でしょう|সম্ভবত|অনুমান করা।|সাধারণ রূপ + でしょう|あしたは あめでしょう。|あしたわ あめでしょう|কাল সম্ভবত বৃষ্টি হবে।|かれは くるでしょう。|かれわ くるでしょう|সে সম্ভবত আসবে।
+〜や 〜など|ইত্যাদি|কয়েকটা জিনিসের নাম বলে বাকিটা বোঝানো।|A + や + B + など|つくえの うえに ほんや ペンなどが あります。|つくえの うえに ほんや ぺんなどが あります|টেবিলে বই, কলম ইত্যাদি আছে।|パンや たまごを かいました。|ぱんや たまごお かいました|রুটি, ডিম এসব কিনেছি।
+〜だけ|শুধু|সীমা বোঝাতে।|শব্দ + だけ|みずだけ のみます。|みずだけ のみます|শুধু পানি পান করি।|ひとつだけ ください。|ひとつだけ ください|শুধু একটা দিন।
+〜ましょうか|করে দেব?|অন্যকে সাহায্যের প্রস্তাব।|ক্রিয়া + ましょうか|てつだいましょうか。|てつだいましょうか|সাহায্য করব?|まどを あけましょうか。|まどお あけましょうか|জানালা খুলে দেব?
+〜が ほしいです|জিনিস চাওয়া|কোনো জিনিস পেতে চাইলে।|জিনিস + が + ほしいです|あたらしい くつが ほしいです。|あたらしい くつが ほしいです|নতুন জুতা চাই।|いまは なにも ほしくないです。|いまわ なにも ほしくないです|এখন কিছু চাই না।
+〜に いきます (উদ্দেশ্য)|কিছু করতে যাওয়া|ます বাদ দিয়ে に いきます।|কাজ + に + いきます|パンを かいに いきます。|ぱんお かいに いきます|রুটি কিনতে যাই।|えいがを みに いきます。|えいがお みに いきます|সিনেমা দেখতে যাই।
+〜なくても いいです|না করলেও চলে|বাধ্যতা নেই।|ない-রূপের い বাদ + くてもいいです|あした こなくても いいです。|あした こなくても いいです|কাল না আসলেও চলবে।|くつを ぬがなくても いいです。|くつお ぬがなくても いいです|জুতা না খুললেও হবে।
+〜なければ なりません|করতেই হবে|বাধ্যতা।|ない-রূপের い বাদ + ければなりません|くすりを のまなければ なりません。|くすりお のまなければ なりません|ওষুধ খেতেই হবে।|しゅくだいを しなければ なりません。|しゅくだいお しなければ なりません|বাড়ির কাজ করতেই হবে।
+〜ほうが いいです|করা ভালো|পরামর্শ দেওয়া।|た-রূপ + ほうがいいです|はやく ねたほうが いいです。|はやく ねたほうが いいです|তাড়াতাড়ি ঘুমানো ভালো।|おさけは のまないほうが いいです。|おさけわ のまないほうが いいです|মদ না খাওয়া ভালো।
+〜とき|যখন|কোনো সময়ের কথা বলা।|বাক্য + とき|ひまな とき、ほんを よみます。|ひまな とき ほんお よみます|অবসরে বই পড়ি।|こどもの とき、うみが すきでした。|こどもの とき うみが すきでした|ছোটবেলায় সমুদ্র ভালো লাগত।
+〜に なります・くなります|হয়ে যাওয়া|অবস্থার পরিবর্তন।|বিশেষ্য + になります / い-বিশেষণ + くなります|いしゃに なりたいです。|いしゃに なりたいです|ডাক্তার হতে চাই।|さむく なりました。|さむく なりました|ঠান্ডা পড়ে গেছে।
+もう・まだ|হয়ে গেছে, এখনও হয়নি|もう + ました এবং まだ + ていません।|もう 〜ました / まだ 〜ていません|もう ごはんを たべました。|もう ごはんお たべました|ভাত খেয়ে ফেলেছি।|まだ しゅくだいを していません。|まだ しゅくだいお していません|এখনও বাড়ির কাজ করিনি।
+どうやって・どのくらい|কীভাবে, কতক্ষণ|উপায় বা পরিমাণ জানতে চাওয়া।|どうやって / どのくらい + প্রশ্ন|えきまで どうやって いきますか。|えきまで どうやって いきますか|স্টেশনে কীভাবে যাব?|どのくらい かかりますか。|どのくらい かかりますか|কতক্ষণ লাগে?`;
+const RM='あa いi うu えe おo かka きki くku けke こko がga ぎgi ぐgu げge ごgo さsa しshi すsu せse そso ざza じji ずzu ぜze ぞzo たta ちchi つtsu てte とto だda ぢji づzu でde どdo なna にni ぬnu ねne のno はha ひhi ふfu へhe ほho ばba びbi ぶbu べbe ぼbo ぱpa ぴpi ぷpu ぺpe ぽpo まma みmi むmu めme もmo やya ゆyu よyo らra りri るru れre ろro わwa をo んn'.split(' ').reduce((m,x)=>(m[x[0]]=x.slice(1),m),{});
+const CB={k:'ক',g:'গ',s:'স',sh:'শ',z:'য',j:'জ',t:'ত',ch:'চ',ts:'ৎস',d:'দ',n:'ন',h:'হ',f:'ফ',b:'ব',p:'প',m:'ম',r:'র'},VM={a:'া',i:'ি',u:'ু',e:'ে',o:'ো'},VI={a:'আ',i:'ই',u:'উ',e:'এ',o:'ও'};
+function read(word){
+  const h=word.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+  let r='',b='',dbl=false,last='';
+  for(let i=0;i<h.length;i++){
+    const c=h[i];
+    if(c==='っ'){dbl=true;continue}
+    if(c==='ー'){r+=last;b+=VI[last]||'';continue}
+    let y=RM[c];if(!y){r+=c===' '?' ':'';b+=c===' '?' ':'';last='';continue}
+    if(c==='ん'){r+='n';b+='ন';last='';continue}
+    if(c==='う'&&last==='o'){r+='u';last='o';continue}
+    let v=y.slice(-1),k=y.slice(0,-1),glide='';
+    const s='ゃゅょ'.indexOf(h[i+1]||'x');
+    if(s>=0){v='auo'[s];i++;if(!['sh','ch','j'].includes(k))glide='y'}
+    if(dbl){r+=k[0]||'';b+=(CB[k]||'')+'্';dbl=false}
+    r+=k+glide+v;
+    if(glide)b+=CB[k]+'ি'+{a:'য়া',u:'উ',o:'য়ো'}[v];
+    else if(k==='y')b+={a:'ইয়া',u:'ইউ',o:'ইয়ো'}[v];
+    else if(k==='w')b+='ওয়া';
+    else b+=k?CB[k]+VM[v]:VI[v];
+    last=v;
+  }
+  return [b,r];
+}
+KX.split('\n').forEach(l=>{const [k,bn,en,ku,on]=l.split('|'),a=read(ku),o=read(on);K.push([k,bn,en,ku,a[0],a[1],on,o[0],o[1],null])});
+const seen=new Set(V.map(v=>v[0]));
+WX.split('\n').forEach(l=>{const [w,bn,en]=l.split('|'),p=read(w);if(!seen.has(w))V.push([w,p[0],p[1],bn,en])});
+GX.split('\n').forEach(l=>{const [p,t,x,f,a,ar,ab,c,cr,cb]=l.split('|'),m=read(ar),n=read(cr);G.push({p,t,x:[x],f,e:[[a,m[0],m[1],ab,''],[c,n[0],n[1],cb,'']]})});
+const ST={'十':['M14 48L86 48','M50 12L50 90'],'八':['M38 28C36 52 28 70 12 86','M56 18C60 52 70 70 90 84'],'土':['M24 42L76 42','M50 14L50 82','M12 83L88 83'],'大':['M14 38L86 38','M50 12C50 52 38 72 14 90','M52 42C60 64 72 78 90 88'],'上':['M48 14L48 82','M50 46L78 46','M12 83L88 83'],'下':['M12 20L88 20','M46 22L46 90','M52 42L70 58'],'中':['M20 30L20 66','M20 30L80 30L80 66','M20 64L80 64','M50 10L50 92'],'田':['M18 18L18 84','M18 18L82 18L82 84','M50 20L50 80','M20 49L80 49','M20 80L80 80'],'目':['M28 12L28 90','M28 12L72 12L72 90','M28 36L72 36','M28 60L72 60','M28 85L72 85'],'力':['M18 36L74 36C74 62 70 78 66 86Q62 90 52 82','M48 12C46 52 34 72 14 88'],'小':['M50 12L50 84Q50 90 38 80','M30 38C26 54 20 64 12 74','M70 36C78 48 84 58 90 70'],'千':['M70 12C56 22 40 26 24 28','M12 50L88 50','M50 25L50 92'],'天':['M22 20L78 20','M14 46L86 46','M50 22C50 58 38 76 14 90','M52 48C60 68 72 80 90 88'],'本':['M14 34L86 34','M50 10L50 92','M49 35C40 54 28 66 12 76','M51 35C60 54 72 66 88 76','M33 70L67 70'],'白':['M52 8C48 18 44 22 38 28','M24 28L24 90','M24 28L76 28L76 90','M24 57L76 57','M24 85L76 85'],'百':['M14 16L86 16','M50 18C46 28 42 32 36 38','M28 38L28 90','M28 38L72 38L72 90','M28 62L72 62','M28 85L72 85'],'入':['M44 18C46 48 32 70 12 88','M30 16L52 16C58 46 70 70 90 86'],'七':['M14 52L86 38','M40 14L40 74Q40 84 52 84L76 84Q84 84 84 68'],'九':['M42 14C42 52 32 72 14 88','M18 38L68 38C66 62 62 84 76 86Q88 88 88 70'],'手':['M72 12C58 20 42 22 28 23','M22 40L78 39','M12 60L88 60','M50 21L50 84Q50 92 36 84'],'子':['M26 18L72 18C66 28 58 34 50 38','M50 38Q56 60 50 84Q48 92 36 84','M12 52L88 52'],'五':['M20 18L80 18','M48 18L36 82','M24 48L70 48L66 82','M12 83L88 83'],'火':['M24 36C24 46 20 54 14 60','M80 32C76 42 70 48 64 52','M50 14C52 52 40 76 14 90','M50 52C60 70 72 82 90 90']};
+K.forEach(k=>{if(!k[9])k[9]=ST[k[0]]||null});
+const ST2={"四":["M15 20L15 85","M15 20L85 20L85 85","M40 22Q40 52 24 66","M60 22L60 55Q60 62 78 60","M15 80L85 80"],"六":["M50 10L50 28","M12 36L88 36","M38 50Q30 72 14 88","M62 50Q74 70 86 88"],"万":["M12 20L88 20","M48 22Q46 65 14 90","M46 46L76 46Q76 80 64 90L52 82"],"円":["M18 18L18 90","M18 18L82 18L82 82Q82 92 70 86","M50 18L50 54","M18 54L82 54"],"水":["M50 8L50 84Q50 94 36 86","M14 36L36 36Q30 62 12 76","M82 26Q70 42 54 50","M52 40Q64 68 90 82"],"金":["M50 6Q36 28 8 44","M50 8Q66 30 92 42","M30 40L70 40","M18 56L82 56","M50 40L50 88","M30 66L38 78","M70 64L60 78","M12 90L88 90"],"年":["M34 8Q28 24 14 36","M28 22L82 22","M30 42L76 42","M30 42L30 68","M10 68L92 68","M54 22L54 94"],"時":["M10 22L10 71","M10 22L30 22L30 71","M10 45L30 45","M10 68L30 68","M48 23L88 23","M68 10L68 39","M43 40L93 40","M43 59L93 59","M78 47L78 87Q78 94 70 87","M56 67L62 77"],"分":["M36 12Q28 36 10 50","M62 12Q72 36 92 48","M28 52L70 52Q70 84 60 90L48 84","M48 54Q44 76 18 92"],"半":["M28 14L38 30","M72 12L62 30","M22 44L78 44","M10 66L90 66","M50 8L50 94"],"今":["M50 8Q36 30 8 46","M50 10Q66 32 92 44","M40 38L58 46","M28 58L70 58Q66 74 46 92"],"週":["M34 12Q34 55 24 76","M34 12L86 12L86 68Q86 76 74 70","M46 28L74 28","M60 18L60 40","M44 40L76 40","M49 50L49 68","M49 50L71 50L71 68","M49 66L71 66","M14 10L26 19","M8 39L26 39Q22 52 14 59Q29 64 24 82","M8 86Q22 75 31 82Q55 91 95 88"],"毎":["M34 6Q28 20 14 32","M28 20L84 20","M36 34Q34 60 26 86","M36 36L76 36Q76 80 72 94L60 88","M48 44L56 54","M12 62L90 62","M46 70L54 80"],"男":["M29 11L29 46","M29 11L71 11L71 46","M50 12L50 44","M29 28L71 28","M29 44L71 44","M18 62L74 62Q72 90 66 94L54 88","M46 52Q42 80 16 94"],"女":["M50 8Q40 44 28 58Q50 68 76 90","M70 36Q60 74 14 92","M10 38L90 38"],"父":["M36 10Q30 24 14 36","M64 10Q74 24 88 34","M70 36Q52 72 12 92","M32 42Q52 74 90 92"],"母":["M30 12Q28 50 16 78L74 76","M30 12L78 12Q78 74 70 92L58 86","M46 22L56 36","M44 54L56 70","M8 46L92 46"],"友":["M10 28L90 28","M46 8Q38 48 10 70","M36 48L72 48Q54 78 20 94","M36 56Q56 82 90 92"],"左":["M12 28L90 28","M46 8Q36 48 8 76","M40 50L82 50","M60 50L60 88","M28 88L92 88"],"右":["M50 8Q38 48 8 70","M10 28L90 28","M40 54L40 86","M40 54L80 54L80 86","M40 83L80 83"],"外":["M32 8Q26 28 10 46","M28 24L48 24Q44 68 10 92","M24 44L38 58","M68 6L68 94","M70 40L90 56"],"前":["M30 4L40 18","M72 2L60 18","M10 24L90 24","M20 39C20 67 18 81 12 90","M20 39L43 39L43 87Q43 93 36 88","M20 55L43 55","M20 71L43 71","M64 40L64 74","M80 34L80 86Q80 94 68 88"],"後":["M28 8Q22 20 8 30","M32 28Q24 42 8 52","M22 42L22 94","M62 6Q54 18 44 24L66 22","M68 20Q58 34 40 46L80 42","M72 34L82 48","M56 46Q50 58 38 66","M50 56L78 56Q64 82 34 94","M48 64Q64 86 94 94"],"間":["M11 9L11 94","M11 9L41 9L41 45","M11 27L41 27","M11 45L41 45","M59 9L59 45","M59 9L89 9L89 89Q89 96 78 90","M59 27L89 27","M59 45L89 45","M38 53L38 89","M38 53L62 53L62 89","M38 71L62 71","M38 88L62 88"],"東":["M14 18L86 18","M30 31L30 64","M30 31L70 31L70 64","M30 47L70 47","M30 62L70 62","M50 6L50 94","M48 62Q36 80 10 90","M52 62Q68 80 90 90"],"西":["M10 16L90 16","M20 36L20 90","M20 36L80 36L80 90","M40 16Q40 56 24 66","M60 16L60 56Q60 64 76 62","M20 84L80 84"],"南":["M18 18L82 18","M50 6L50 32","M18 34L18 94","M18 34L82 34L82 86Q82 96 70 90","M36 42L42 52","M64 42L58 52","M32 56L68 56","M32 72L68 72","M50 56L50 90"],"北":["M34 12L34 84","M10 40L34 40","M8 78L34 66","M88 28Q76 42 62 46","M62 12L62 76Q62 86 74 86L86 86Q90 84 90 70"],"気":["M30 6Q24 22 10 36","M28 18L84 18","M26 34L76 34","M22 48L70 48Q70 78 84 90L92 76","M32 60L58 90","M58 58Q46 78 20 92"],"雨":["M12 14L88 14","M18 34L18 92","M18 34L82 34L82 86Q82 94 70 90","M50 14L50 88","M30 46L40 54","M30 66L40 74","M60 46L70 54","M60 66L70 74"],"空":["M50 4L50 17","M18 18L18 35","M18 18L82 18Q82 28 74 35","M40 34Q34 48 18 56","M60 34L60 48Q62 52 80 52","M32 64L68 64","M50 64L50 90","M14 90L86 90"],"花":["M14 20L86 20","M36 7L36 31","M64 7L64 31","M38 36Q28 56 10 68","M28 54L28 94","M82 46Q68 60 52 66","M52 40L52 82Q52 90 66 90L80 90Q90 88 90 74"],"魚":["M42 4Q34 18 18 28","M38 12L62 12Q56 22 48 28","M30 33L30 67","M30 33L70 33L70 67","M50 34L50 64","M30 49L70 49","M30 64L70 64","M18 78L10 94","M38 80L42 90","M58 80L64 90","M78 78L90 92"],"高":["M50 4L50 14","M10 16L90 16","M35 28L35 43","M35 28L65 28L65 43","M35 42L65 42","M16 52L16 96","M16 52L84 52L84 90Q84 96 72 92","M38 67L38 87","M38 67L62 67L62 87","M38 84L62 84"],"安":["M50 4L50 17","M18 18L18 35","M18 18L82 18Q82 28 74 35","M46 36Q38 62 28 72Q50 78 72 94","M68 56Q58 84 18 94","M10 60L90 60"],"長":["M30 8L30 56","M30 10L78 10","M30 25L72 25","M30 40L72 40","M10 56L92 56","M34 56L34 92L52 80","M74 62L52 74","M46 58Q62 84 92 92"],"新":["M26 4L32 12","M8 18L52 18","M18 24L24 36","M42 24L36 36","M6 40L54 40","M10 58L50 58","M30 40L30 94","M28 60Q20 76 6 84","M34 62L48 76","M82 6Q74 14 60 18","M62 18Q64 66 52 92","M62 46L96 46","M80 46L80 96"],"古":["M12 30L88 30","M50 8L50 52","M30 56L30 87","M30 56L70 56L70 87","M30 83L70 83"],"多":["M46 6Q38 20 18 32","M42 16L66 16Q52 40 16 52","M38 28L50 38","M58 42Q48 58 28 68","M54 52L80 52Q64 84 18 96","M48 66L60 76"],"少":["M50 6L50 62Q50 68 40 62","M30 24Q24 42 10 54","M68 24Q78 38 90 52","M74 52Q60 80 18 94"],"行":["M30 8Q24 20 10 30","M34 28Q26 44 8 56","M24 44L24 94","M48 20L86 20","M42 44L94 44","M72 44L72 86Q72 94 58 88"],"来":["M18 20L82 20","M28 30L38 44","M72 28L62 44","M10 50L90 50","M50 8L50 94","M48 52Q36 72 10 86","M52 52Q68 74 90 86"],"出":["M50 8L50 86","M22 20L22 46L78 46","M78 20L78 48","M14 54L14 88L86 88","M86 52L86 94"],"見":["M33 6L33 60","M33 6L67 6L67 60","M33 22L67 22","M33 39L67 39","M33 57L67 57","M38 66Q36 85 12 94","M60 66L60 90Q60 93 72 93L87 93Q90 93 90 86"],"聞":["M11 9L11 94","M11 9L41 9L41 45","M11 27L41 27","M11 45L41 45","M59 9L59 45","M59 9L89 9L89 89Q89 96 78 90","M59 27L89 27","M59 45L89 45","M34 54L66 54","M41 54L41 85","M59 54L59 93","M41 64L59 64","M41 74L59 74","M33 87L67 82"],"話":["M18 10L26 20","M8 30L36 30","M12 44L32 44","M12 58L32 58","M12 70L12 90","M12 70L32 70L32 90","M12 87L32 87","M90 8Q76 18 52 22","M46 40L96 40","M72 22L72 62","M57 66L57 90","M57 66L87 66L87 90","M57 87L87 87"],"読":["M18 10L26 20","M8 30L36 30","M12 44L32 44","M12 58L32 58","M12 70L12 90","M12 70L32 70L32 90","M12 87L32 87","M50 14L90 14","M70 4L70 30","M46 30L94 30","M50 40L50 54","M50 40L90 40Q90 48 82 56","M62 56Q60 82 44 94","M76 56L76 86Q76 92 86 92Q94 90 94 76"],"書":["M24 12L74 12L74 40","M14 26L90 26","M24 40L74 40","M12 52L88 52","M50 4L50 62","M33 65L33 94","M33 65L67 65L67 94","M33 79L67 79","M33 93L67 93"],"言":["M42 6L58 17","M18 28L82 28","M28 44L72 44","M28 59L72 59","M28 72L28 94","M28 72L72 72L72 94","M28 90L72 90"],"食":["M50 4Q37 24 12 41","M50 6Q63 26 88 41","M46 26L54 33","M32 39L32 87","M32 39L68 39L68 65","M32 52L68 52","M32 65L68 65","M32 87L52 78","M71 70L52 79","M50 68Q63 87 85 94"],"飲":["M23 8Q17 25 4 39","M23 10Q30 25 41 36","M19 27L24 34","M12 39L12 83","M12 39L32 39L32 64","M12 52L32 52","M12 64L32 64","M12 83L25 76","M25 69L40 90","M68 8Q62 24 52 36","M62 24L90 24Q88 32 82 40","M72 38Q70 70 48 94","M72 58Q78 82 96 92"],"立":["M50 6L50 22","M18 26L82 26","M30 42L40 74","M70 40L60 74","M10 82L90 82"],"休":["M28 10Q22 32 7 48","M19 32L19 92","M39 36L95 36","M67 12L67 91","M66 37Q58 64 39 77","M68 37Q78 63 95 77"],"会":["M50 6Q36 30 8 46","M50 8Q66 32 92 44","M32 42L68 42","M18 58L82 58","M48 60Q40 78 26 90L76 86","M66 72L80 92"],"買":["M18 8L18 32","M18 8L82 8L82 32","M39 8L39 32","M61 8L61 32","M18 32L82 32","M30 42L30 78","M30 42L70 42L70 78","M30 53L70 53","M30 64L70 64","M30 76L70 76","M41 81Q36 89 23 95","M59 81L76 95"],"学":["M24 8L32 20","M48 4L54 18","M78 6L68 20","M14 26L14 42","M14 28L86 28Q86 36 78 44","M32 46L68 46L50 60","M50 60L50 90Q50 96 38 90","M12 70L88 70"],"校":["M5 36L37 36","M21 12L21 91","M20 37Q16 64 5 77","M22 37Q27 63 37 77","M68 6L68 22","M42 24L96 24","M60 34Q54 46 44 52","M76 34Q84 44 94 50","M82 52Q70 80 42 96","M54 56Q68 82 96 96"],"先":["M32 8Q28 24 14 36","M28 24L78 24","M50 6L50 46","M10 48L90 48","M37 52Q35 80 12 94","M58 52L58 88Q58 92 71 92L85 92Q88 91 88 82"],"生":["M32 8Q28 28 12 44","M26 28L82 28","M22 56L78 56","M52 8L52 90","M8 90L92 90"],"名":["M46 6Q36 26 14 40","M42 18L70 18Q56 46 12 62","M36 32L50 44","M42 62L42 91","M42 62L78 62L78 91","M42 88L78 88"],"語":["M17 10L23 20","M6 30L34 30","M10 44L30 44","M10 58L30 58","M10 70L10 90","M10 70L30 70L30 90","M10 87L30 87","M44 10L94 10","M66 10L56 46","M48 28L82 28L80 46","M40 48L96 48","M55 64L55 90","M55 64L83 64L83 90","M55 87L83 87"],"何":["M28 10Q22 32 7 48","M19 32L19 92","M38 18L96 18","M45 40L45 64","M45 40L67 40L67 64","M45 61L67 61","M82 18L82 86Q82 94 70 88"],"車":["M23 15L77 15","M26 30L26 65","M26 30L74 30L74 65","M26 47L74 47","M26 62L74 62","M12 78L88 78","M50 6L50 94"],"電":["M24 6L76 6","M16 18L16 31","M16 18L84 18L84 28Q82 32 74 31","M50 7L50 46","M29 26L39 30","M29 37L39 41","M61 26L71 30","M61 37L71 41","M22 54L22 78","M22 54L78 54L78 78","M22 66L78 66","M22 78L78 78","M50 48L50 86Q50 94 64 94L84 94Q90 92 90 82"],"駅":["M12 15L12 61","M12 15L40 15","M25 15L25 61","M12 30L37 30","M12 46L37 46","M12 61L42 61Q42 85 35 92L31 87","M8 72L5 87","M14 72L16 84","M21 72L24 83","M28 72L31 82","M58 10L58 50","M58 10L90 10L90 36","M58 36L90 36","M58 36Q58 74 48 92","M70 40Q76 74 96 92"],"道":["M44 6L52 18","M76 6L66 18","M32 22L92 22","M62 22L56 34","M48 35L48 74","M48 35L76 35L76 74","M48 47L76 47","M48 59L76 59","M48 72L76 72","M14 10L26 19","M8 39L26 39Q22 52 14 59Q29 64 24 82","M8 86Q22 75 31 82Q55 91 95 88"],"店":["M50 4L50 16","M18 18L90 18","M22 18Q22 68 8 94","M58 28L58 62","M58 44L80 44","M42 64L42 90","M42 64L78 64L78 90","M42 87L78 87"],"社":["M20 8L28 18","M8 30L40 30Q30 52 6 66","M26 46L26 94","M28 50L40 62","M48 40L94 40","M70 12L70 88","M44 90L96 90"],"国":["M12 10L12 92","M12 10L88 10L88 92","M30 28L70 28","M34 48L66 48","M50 28L50 70","M28 70L72 70","M60 56L68 64","M12 86L88 86"],"耳":["M16 13L84 13","M32 13L32 78","M68 13L68 94","M32 35L68 35","M32 56L68 56","M15 82L85 71"],"足":["M33 9L33 37","M33 9L67 9L67 37","M33 34L67 34","M50 42L50 84","M52 60L78 60","M30 56Q28 76 10 92","M30 70Q48 94 92 92"],"午":["M34 8Q28 26 14 40","M28 24L80 24","M8 54L92 54","M50 24L50 96"],"牛":["M32 10Q28 28 14 42","M28 30L80 30","M8 60L92 60","M52 6L52 96"],"犬":["M12 38L88 38","M50 8Q50 62 12 92","M52 40Q64 72 90 90","M68 12L80 24"],"米":["M26 14L38 32","M74 12L62 32","M10 46L90 46","M50 6L50 96","M48 48Q36 74 10 88","M52 48Q66 74 90 88"],"元":["M24 16L76 16","M10 40L90 40","M38 45Q36 77 12 93","M60 45L60 86Q60 92 72 92L87 92Q90 91 90 80"],"兄":["M30 12L30 43","M30 12L70 12L70 43","M30 39L70 39","M38 52Q36 80 12 94","M60 52L60 88Q60 92 72 92L87 92Q90 91 90 82"],"門":["M13 9L13 94","M13 9L41 9L41 45","M13 27L41 27","M13 45L41 45","M59 9L59 45","M59 9L87 9L87 89Q87 96 76 90","M59 27L87 27","M59 45L87 45"],"青":["M22 14L78 14","M28 28L72 28","M12 42L88 42","M50 4L50 42","M36 52C36 76 34 87 25 95","M36 52L70 52L70 92Q70 97 59 93","M36 66L70 66","M36 78L70 78"],"赤":["M24 22L76 22","M50 6L50 42","M12 42L88 42","M40 44Q38 76 14 92","M60 44L60 88Q60 94 50 88","M28 58L16 72","M72 56L86 72"],"夕":["M48 8Q38 32 12 50","M44 24L74 24Q62 70 18 94","M38 44L56 58"],"早":["M33 8L33 49","M33 8L67 8L67 49","M33 28L67 28","M33 47L67 47","M10 68L90 68","M50 52L50 96"],"文":["M50 6L50 24","M12 28L88 28","M70 30Q52 72 10 92","M30 42Q52 76 90 92"],"字":["M50 4L50 17","M18 18L18 35","M18 18L82 18Q82 28 74 35","M30 42L68 42L50 56","M50 56L50 90Q50 96 38 90","M14 70L86 70"],"正":["M14 14L86 14","M52 14L52 88","M52 50L82 50","M28 42L28 88","M8 90L92 90"],"工":["M18 20L82 20","M50 20L50 80","M8 82L92 82"],"公":["M36 10Q30 36 10 52","M62 10Q72 36 92 50","M50 44Q40 70 24 88L74 84","M64 66L80 90"]};
+K.forEach(k=>{if(!k[9])k[9]=ST2[k[0]]||null});
+const TIPS=[["নিজের থেকে দূরত্ব দেখে শব্দ বাছুন।", "\"ওটা কী?\"", "あれは なんですか。"], ["この-এর পরে বিশেষ্য ছাড়া বাক্য হয় না।", "\"এই বইটা আমার।\"", "この ほんは わたしのです。"], ["প্রশ্নের উত্তরেও একই ধরনের শব্দ আসে।", "\"ব্যাংক কোথায়?\"", "ぎんこうは どこですか。"], ["は-এর সাথে も একসাথে বসে না।", "\"আমার বন্ধুও যায়।\"", "ともだちも いきます。"], ["と শুধু বিশেষ্য জোড়ে, বাক্য নয়।", "\"বই আর কলম\"", "ほんと ペン"], ["থাকা বোঝাতে に, কাজ বোঝাতে で।", "\"পার্কে খেলি।\"", "こうえんで あそびます。"], ["から ও まで আলাদাভাবেও ব্যবহার করা যায়।", "\"সোমবার থেকে শুক্রবার\"", "げつようびから きんようびまで"], ["প্রাণীর জন্য います বলতে ভুলবেন না।", "\"ঘরে একটা কুকুর আছে।\"", "へやに いぬが います。"], ["অতীতের শব্দ (きのう) থাকলে ました দিন।", "\"গতকাল গিয়েছিলাম।\"", "きのう いきました。"], ["প্রশ্নের মতো দেখালেও এটা আমন্ত্রণ।", "\"সিনেমা দেখবেন?\"", "えいがを みませんか。"], ["ওপরের কাউকে প্রস্তাবে সাবধানে ব্যবহার করুন।", "\"চলুন খাই।\"", "たべましょう。"], ["অন্যের ইচ্ছা বলতে たいです সরাসরি ব্যবহার করবেন না।", "\"পড়তে চাই।\"", "よみたいです。"], ["て-রূপ গ্রুপ অনুযায়ী বদলায়, আলাদা করে মুখস্থ করুন।", "\"দেখুন।\"", "みてください。"], ["しる ক্রিয়ায় \"জানি\" হলো しっています।", "\"এখন খাচ্ছি।\"", "いま たべています。"], ["উত্তরে はい、どうぞ বলতে পারেন।", "\"যেতে পারি?\"", "いってもいいですか。"], ["এটা কড়া নিষেধ, ভদ্রতার সাথে ব্যবহার করুন।", "\"এখানে ঘুমানো নিষেধ।\"", "ここで ねてはいけません。"], ["いい-এর রূপ よくないです, よかったです।", "\"গরম না।\"", "あつくないです。"], ["きれい দেখতে い-বিশেষণ হলেও আসলে な।", "\"সুন্দর ফুল\"", "きれいな はな"], ["すき ক্রিয়া নয়, な-বিশেষণ।", "\"গান পছন্দ করি।\"", "おんがくが すきです。"], ["কারণ সবসময় আগে বলুন।", "\"বৃষ্টি, তাই যাব না।\"", "あめですから、いきません。"], ["যেটা বেশি, তার পরে のほうが।", "\"বিড়ালের চেয়ে কুকুর বড়।\"", "ねこより いぬのほうが おおきいです。"], ["ない-রূপ আগে শিখে নিন।", "\"যাবেন না।\"", "いかないでください。"], ["বিশেষ্যের পরে の লাগে।", "\"যাওয়ার আগে\"", "いくまえに"], ["てから-তে ক্রম গুরুত্বপূর্ণ।", "\"খেয়ে তারপর যাই।\"", "たべてから いきます。"], ["শেষে します দিতে ভুলবেন না।", "\"পড়ি, লিখি ইত্যাদি।\"", "よんだり かいたりします。"], ["নির্দিষ্ট সময়ের অতীত কাজে সাধারণত ました বলুন।", "\"সুশি খেয়েছি কখনও।\"", "すしを たべたことが あります。"], ["こと বাদ দেবেন না।", "\"জাপানি বলতে পারি।\"", "にほんごを はなすことが できます。"], ["অন্যের পরিকল্পনা জানতে ভদ্রভাবে প্রশ্ন করুন।", "\"কেনার ইচ্ছা আছে।\"", "かうつもりです。"], ["নিশ্চিত হলে でしょう ব্যবহার করবেন না।", "\"কাল ঠান্ডা হবে সম্ভবত।\"", "あしたは さむいでしょう。"], ["や মানে তালিকা অসম্পূর্ণ।", "\"কুকুর, বিড়াল ইত্যাদি\"", "いぬや ねこなど"], ["だけ-এর পরে ক্রিয়া হ্যাঁ-বাচক থাকতে পারে।", "\"শুধু আমি\"", "わたしだけ"], ["নিজে সাহায্য দিতে চাইলে ব্যবহার করুন।", "\"ব্যাগটা ধরব?\"", "かばんを もちましょうか。"], ["ক্রিয়ার ইচ্ছায় たい, জিনিসের ইচ্ছায় ほしい।", "\"পানি চাই।\"", "みずが ほしいです。"], ["উদ্দেশ্যের に-এর আগে ます থাকে না।", "\"দেখা করতে যাই।\"", "あいに いきます。"], ["\"করবেন না\" নয়, \"না করলেও চলে\" বোঝায়।", "\"না খেলেও চলবে।\"", "たべなくても いいです。"], ["বাক্যটা লম্বা, ধীরে অনুশীলন করুন।", "\"যেতেই হবে।\"", "いかなければ なりません。"], ["পরামর্শে হ্যাঁ-বাচকে た-রূপ বসে।", "\"বিশ্রাম নেওয়া ভালো।\"", "やすんだほうが いいです。"], ["বিশেষ্যের পরে の とき।", "\"অসুখের সময়\"", "びょうきの とき"], ["な-বিশেষণের পরে に なります।", "\"সুস্থ হয়ে গেছি।\"", "げんきに なりました。"], ["まだ-র উত্তরে いいえ、まだです বলা যায়।", "\"এখনও না।\"", "まだです。"], ["সময়ের পরিমাণে ぐらい যোগ হতে পারে।", "\"কীভাবে যান?\"", "どうやって いきますか。"]];
+TIPS.forEach((t,i)=>{const g=G[i+5];if(g){g.m=t[0];g.q=[t[1]+' জাপানিতে বলুন।',t[2]]}});
+const N4=[["不","না, অ-","not","","フ",["M14 18L86 18","M56 20Q42 48 10 68","M50 42L50 94","M62 44L86 66"]],["世","পৃথিবী, প্রজন্ম","world","よ","セイ",["M8 36L92 36","M48 12L48 66","M72 8L72 66","M48 66L72 66","M22 16L22 88L90 88"]],["主","প্রধান, মালিক","main, owner","ぬし","シュ",["M46 4L58 16","M20 30L80 30","M26 58L74 58","M50 30L50 90","M10 90L90 90"]],["以","দিয়ে, থেকে","by means of","","イ",["M18 18L18 76L38 60","M36 24L48 42","M74 14Q72 66 36 94","M66 64L90 92"]],["仕","সেবা, কাজ","serve","つか","シ",["M28 10Q22 32 7 48","M19 32L19 92","M38 36L96 36","M67 8L67 86","M46 88L90 88"]],["代","বদলে, যুগ","substitute, era","か","ダイ",["M28 10Q22 32 7 48","M19 32L19 92","M38 42L92 34","M56 8Q60 70 92 90L94 70","M78 12L88 24"]],["体","শরীর","body","からだ","タイ",["M26 10Q21 32 7 48","M18 32L18 92","M39 35L93 35","M66 10L66 92","M65 37Q57 64 39 78","M67 37Q77 64 93 78","M50 74L80 74"]],["作","তৈরি করা","make","つく","サク",["M26 10Q21 32 7 48","M18 32L18 92","M54 6Q48 26 36 40","M50 24L94 24","M60 24L60 96","M60 46L90 46","M60 68L92 68"]],["切","কাটা","cut","き","セツ",["M8 38L44 28","M22 10L22 72Q24 80 46 70","M48 20L86 20Q86 80 74 92L64 84","M66 20Q62 66 38 90"]],["区","ওয়ার্ড, এলাকা","ward","","ク",["M12 14L90 14","M68 30Q56 60 30 76","M36 36Q56 54 72 72","M16 14L16 86L92 86"]],["去","চলে যাওয়া","leave, past","さ","キョ",["M27 22L73 22","M50 9L50 44","M20 44L80 44","M48 52Q40 70 24 86L76 82","M66 66L82 92"]],["台","মঞ্চ, গণনা শব্দ","stand","","ダイ",["M50 6Q40 28 24 42L76 38","M62 22L82 46","M30 57L30 90","M30 57L70 57L70 90","M30 86L70 86"]],["合","মেলা, মিলিত হওয়া","fit, join","あ","ゴウ",["M50 6Q36 28 8 46","M50 8Q66 32 92 44","M32 42L68 42","M32 58L32 90","M32 58L68 58L68 90","M32 87L68 87"]],["同","একই","same","おな","ドウ",["M16 10L16 94","M16 10L84 10L84 86Q84 96 72 90","M32 32L68 32","M35 47L35 75","M35 47L65 47L65 75","M35 72L65 72"]],["回","বার, ঘোরা","times, turn","まわ","カイ",["M12 10L12 92","M12 10L88 10L88 92","M32 33L32 70","M32 33L68 33L68 70","M32 66L68 66","M12 86L88 86"]],["品","পণ্য","goods","しな","ヒン",["M33 8L33 39","M33 8L67 8L67 39","M33 35L67 35","M9 59L9 92","M9 59L43 59L43 92","M9 88L43 88","M57 59L57 92","M57 59L91 59L91 92","M57 88L91 88"]],["味","স্বাদ","taste","あじ","ミ",["M6 29L6 64","M6 29L30 29L30 64","M6 60L30 60","M44 30L88 30","M36 50L96 50","M66 8L66 96","M64 52Q54 76 38 86","M68 52Q80 74 96 84"]],["地","মাটি, ভূমি","ground","","チ",["M8 45L30 45","M19 25L19 76","M5 78L33 78","M40 44L88 30Q92 62 78 70L70 62","M66 8L66 68","M50 22L50 76Q50 90 66 90L88 90Q96 88 94 72"]],["太","মোটা","thick","ふと","タイ",["M14 38L86 38","M50 12C50 52 38 72 14 90","M52 42C60 64 72 78 90 88","M40 74L54 88"]],["好","পছন্দ","like","す","コウ",["M23 13Q18 45 13 57Q23 66 35 85","M32 38Q28 71 6 87","M5 39L41 39","M60 22L83 22C80 31 76 37 72 40","M72 40Q75 60 72 82Q71 89 65 82","M52 53L92 53"]],["妹","ছোট বোন","younger sister","いもうと","マイ",["M20 13Q16 45 11 57Q20 66 30 85","M28 38Q24 71 6 87","M4 39L36 39","M50 28L88 28","M40 48L96 48","M68 6L68 96","M66 50Q56 74 42 86","M70 50Q80 72 96 84"]],["姉","বড় বোন","older sister","あね","シ",["M20 13Q16 45 11 57Q20 66 30 85","M28 38Q24 71 6 87","M4 39L36 39","M70 8L70 21","M47 27L93 27","M54 43L54 77","M54 43L86 43L86 72Q86 79 80 75","M70 27L70 94"]],["市","শহর, বাজার","city","いち","シ",["M50 4L50 18","M12 24L88 24","M24 42L24 78","M24 42L76 42L76 72Q76 80 66 76","M50 24L50 96"]],["広","প্রশস্ত","wide","ひろ","コウ",["M50 4L50 18","M18 22L90 22","M22 22Q22 70 6 94","M60 36Q54 62 36 84L84 78","M70 60L90 92"]],["引","টানা","pull","ひ","イン",["M12 16L54 16L54 42","M16 42L54 42","M16 42L14 66L56 66Q54 92 44 94L34 86","M80 6L80 96"]],["弟","ছোট ভাই","younger brother","おとうと","テイ",["M30 4L40 16","M68 4L58 16","M22 24L72 24L72 42","M26 42L72 42","M26 42L22 62L80 62Q78 80 66 78","M48 24L48 96","M46 64Q34 82 14 92"]],["心","মন, হৃদয়","heart","こころ","シン",["M14 40Q16 66 6 80","M32 32Q34 84 56 90Q78 92 76 66","M50 24L62 42","M76 34L92 54"]],["思","ভাবা","think","おも","シ",["M29 10L29 48","M29 10L71 10L71 48","M50 11L50 45","M29 28L71 28","M29 45L71 45","M20 69Q21 82 13 90","M35 65Q37 92 55 95Q74 96 72 82","M50 60L60 70","M72 66L85 76"]],["方","দিক, পদ্ধতি","direction","かた","ホウ",["M50 6L50 22","M10 28L90 28","M46 28Q44 70 10 92","M44 52L72 52Q72 86 62 94L50 86"]],["明","উজ্জ্বল","bright","あか","メイ",["M10 22L10 71","M10 22L30 22L30 71","M10 45L30 45","M10 68L30 68","M56 11C56 55 53 76 45 90","M56 11L86 11L86 85Q86 94 77 87","M56 36L86 36","M56 60L86 60"]],["有","আছে","exist","あ","ユウ",["M52 4Q38 40 8 62","M10 24L90 24","M41 43C41 71 38 85 31 94","M41 43L71 43L71 91Q71 97 61 92","M41 59L71 59","M41 75L71 75"]],["服","পোশাক","clothes","","フク",["M10 13C10 56 8 76 2 91","M10 13L34 13L34 85Q34 94 27 87","M10 38L34 38","M10 61L34 61","M52 12L88 12L88 40Q88 46 76 42","M52 12L52 94","M52 52L88 52Q78 80 56 96","M62 58Q76 84 96 94"]],["村","গ্রাম","village","むら","ソン",["M4 35L40 35","M22 10L22 92","M21 37Q16 64 4 78","M23 37Q29 64 40 78","M46 32L96 32","M78 6L78 86Q78 96 64 88","M54 48L64 62"]],["林","বন","woods","はやし","リン",["M2 35L44 35","M23 10L23 92","M22 37Q16 64 2 78","M24 37Q31 64 44 78","M52 35L98 35","M75 10L75 92","M74 37Q68 64 52 78","M76 37Q84 64 98 78"]],["森","ঘন বন","forest","もり","シン",["M28 15L72 15","M50 2L50 44","M49 16Q43 30 28 37","M51 16Q59 29 72 37","M2 64L46 64","M24 50L24 96","M23 65Q17 80 2 88","M25 65Q33 80 46 88","M54 64L98 64","M76 50L76 96","M75 65Q69 80 54 88","M77 65Q85 80 98 88"]],["止","থামা","stop","と","シ",["M50 8L50 86","M52 44L82 44","M24 34L24 86","M8 88L92 88"]],["歩","হাঁটা","walk","ある","ホ",["M50 4L50 44","M50 22L78 22","M28 14L28 44","M10 46L90 46","M50 50L50 76Q50 82 40 76","M32 58Q26 70 14 78","M76 54Q60 84 16 98"]],["注","ঢালা, মনোযোগ","pour","そそ","チュウ",["M10 11L22 24","M4 38L16 51","M5 90Q14 72 21 56","M60 6L70 18","M45 32L89 32","M50 57L84 57","M67 32L67 82","M41 82L93 82"]],["洋","সাগর, পশ্চিমা","ocean, Western","","ヨウ",["M10 11L22 24","M4 38L16 51","M5 90Q14 72 21 56","M48 6L58 20","M86 4L74 20","M44 26L92 26","M46 46L90 46","M38 68L98 68","M68 26L68 98"]],["海","সমুদ্র","sea","うみ","カイ",["M10 11L22 24","M4 38L16 51","M5 90Q14 72 21 56","M52 4Q48 18 38 30","M50 16L94 16","M50 34Q48 60 40 76L88 76","M50 34L88 34Q88 80 80 94L68 88","M66 40L70 48","M34 56L98 56","M64 62L68 70"]],["用","ব্যবহার","use","もち","ヨウ",["M24 12Q24 70 10 94","M24 12L80 12L80 86Q80 96 68 90","M24 38L80 38","M24 62L80 62","M52 12L52 90"]],["町","ছোট শহর","town","まち","チョウ",["M7 25L7 71","M7 25L41 25L41 71","M24 26L24 68","M7 47L41 47","M7 68L41 68","M48 24L96 24","M76 24L76 86Q76 96 62 90"]],["界","জগৎ","world","","カイ",["M29 8L29 46","M29 8L71 8L71 46","M50 9L50 43","M29 26L71 26","M29 43L71 43","M48 48Q34 62 10 70","M52 48Q66 62 92 68","M38 64Q38 84 22 96","M64 62L64 96"]],["的","লক্ষ্য","target","まと","テキ",["M26 4L18 18","M10 20L10 92","M10 20L42 20L42 92","M10 52L42 52","M10 86L42 86","M66 6Q62 24 52 40","M62 24L90 24Q90 82 80 94L68 86","M64 46L74 60"]],["知","জানা","know","し","チ",["M22 6Q18 20 8 32","M18 22L48 22","M6 48L52 48","M30 22Q32 70 8 94","M32 60L48 82","M61 35L61 77","M61 35L91 35L91 77","M61 72L91 72"]],["私","আমি","I, private","わたし","シ",["M35 10Q25 19 11 22","M3 37L47 37","M25 22L25 92","M24 39Q17 63 4 78","M26 39Q33 61 46 74","M74 10Q68 50 52 84L90 80","M76 54L94 92"]],["肉","মাংস","meat","","ニク",["M16 24L16 94","M16 24L84 24L84 86Q84 96 70 90","M50 6Q46 42 26 58","M48 36L66 52","M50 48Q46 70 28 82","M48 66L68 80"]],["自","নিজ","self","みずか","ジ",["M52 2L42 18","M24 20L24 96","M24 20L76 20L76 96","M24 44L76 44","M24 68L76 68","M24 92L76 92"]],["色","রং","color","いろ","ショク",["M44 4Q36 20 20 32","M38 14L68 14Q62 26 52 34","M24 36L24 56","M24 36L78 36L78 56","M50 36L50 56","M24 56L78 56","M24 56L24 80Q24 92 42 92L82 92Q92 90 92 72"]],["英","ইংল্যান্ড, উৎকৃষ্ট","English, excel","","エイ",["M14 17L86 17","M36 5L36 28","M64 5L64 28","M30 42L30 62","M30 42L70 42L70 62","M12 62L88 62","M50 28L50 62","M48 64Q36 86 12 96","M52 64Q66 86 90 94"]],["茶","চা","tea","","チャ",["M14 17L86 17","M36 5L36 28","M64 5L64 28","M50 28Q36 46 10 58","M50 30Q66 46 90 56","M32 62L68 62","M50 62L50 92Q50 100 40 94","M34 74L20 88","M66 74L82 88"]],["走","দৌড়ানো","run","はし","ソウ",["M24 18L76 18","M50 4L50 38","M8 40L92 40","M50 40L50 82","M52 60L80 60","M30 56Q28 74 10 92","M30 70Q48 92 94 92"]],["近","কাছে","near","ちか","キン",["M72 8Q60 18 42 20","M42 20Q44 56 30 74","M44 40L92 40","M72 40L72 76","M14 11L25 20","M7 40L25 40Q21 53 14 60Q29 65 23 83","M7 87Q21 76 31 83Q55 92 96 89"]],["通","পার হওয়া","pass through","とお","ツウ",["M38 10L82 10L62 24","M56 16L72 26","M42 30L42 72","M42 30L82 30L82 68Q82 74 74 70","M42 44L82 44","M42 58L82 58","M62 30L62 72","M14 11L25 20","M7 40L25 40Q21 53 14 60Q29 65 23 83","M7 87Q21 76 31 83Q55 92 96 89"]],["送","পাঠানো","send","おく","ソウ",["M44 8L54 20","M80 6L70 20","M42 28L84 28","M36 48L92 48","M62 28Q60 62 38 78","M64 50Q72 66 88 74","M14 11L25 20","M7 40L25 40Q21 53 14 60Q29 65 23 83","M7 87Q21 76 31 83Q55 92 96 89"]],["重","ভারী","heavy","おも","ジュウ",["M72 4Q50 12 26 14","M8 24L92 24","M24 36L24 66","M24 36L76 36L76 66","M24 51L76 51","M24 66L76 66","M50 14L50 90","M18 78L82 78","M8 92L92 92"]],["音","শব্দ, আওয়াজ","sound","おと","オン",["M50 2L50 14","M20 18L80 18","M32 24L38 40","M68 24L62 40","M8 44L92 44","M35 54L35 95","M35 54L65 54L65 95","M35 74L65 74","M35 93L65 93"]],["首","ঘাড়, মাথা","neck","くび","シュ",["M28 4L38 16","M72 4L62 16","M10 22L90 22","M50 22L42 34","M38 42L38 92","M38 42L62 42L62 92","M38 57L62 57","M38 72L62 72","M38 88L62 88"]],["鳥","পাখি","bird","とり","チョウ",["M50 2L44 10","M28 12L28 66","M28 12L72 12L72 42","M28 27L72 27","M28 42L72 42","M28 54L86 54Q86 90 74 98L64 90","M10 70L6 90","M28 70L32 86","M44 70L50 84","M60 68L68 80"]],["黒","কালো","black","くろ","コク",["M24 6L24 40","M24 6L76 6L76 40","M24 22L76 22","M24 38L76 38","M50 6L50 64","M24 52L76 52","M8 66L92 66","M18 76L8 92","M34 78L40 90","M58 78L64 90","M78 76L92 90"]],["風","বাতাস","wind","かぜ","フウ",["M22 8Q24 70 6 94","M22 8L76 8Q74 70 90 92L96 74","M62 20L40 28","M34 36L34 62","M34 36L66 36L66 62","M34 62L66 62","M50 28L50 82","M30 86L70 78","M64 70L74 90"]],["冬","শীত","winter","ふゆ","トウ",["M44 4Q34 22 14 38","M36 16L70 16Q50 52 8 70","M36 28Q58 54 92 66","M46 64L62 74","M36 80L66 94"]],["春","বসন্ত","spring","はる","シュン",["M22 12L78 12","M24 26L76 26","M8 42L92 42","M50 2Q46 40 10 66","M56 42Q68 58 92 64","M36 58L36 95","M36 58L64 58L64 95","M36 76L64 76","M36 94L64 94"]],["夏","গ্রীষ্ম","summer","なつ","カ",["M14 8L86 8","M50 8L42 20","M28 22L28 60","M28 22L72 22L72 60","M28 35L72 35","M28 48L72 48","M28 60L72 60","M42 62Q32 76 14 86","M36 70L70 70Q52 90 12 98","M40 76Q62 92 92 96"]],["秋","শরৎ","autumn","あき","シュウ",["M34 10Q24 19 11 22","M3 37L45 37","M24 22L24 92","M23 39Q16 63 4 78","M25 39Q32 61 44 74","M56 28L60 50","M94 24L84 46","M74 8Q76 66 50 94","M76 56Q82 80 98 90"]],["光","আলো","light","ひかり","コウ",["M50 4L50 38","M22 12L34 32","M78 10L64 32","M8 44L92 44","M38 46Q36 78 8 94","M62 44L62 82Q62 92 76 92L90 92Q94 90 94 74"]],["写","নকল করা, ছবি তোলা","copy","うつ","シャ",["M12 8L12 28","M12 10L88 10Q88 20 80 28","M38 26L30 58","M34 42L74 42","M30 58L78 58Q76 90 62 96L52 88","M14 74L62 74"]],["別","আলাদা","separate","わか","ベツ",["M10 8L10 36","M10 8L48 8L48 36","M10 36L48 36","M4 54L46 54Q46 90 36 96L26 90","M26 36Q24 74 4 94","M66 18L66 68","M88 6L88 88Q88 98 74 92"]],["始","শুরু করা","begin","はじ","シ",["M21 13Q17 45 12 57Q21 66 32 85","M29 38Q25 71 6 87","M4 39L38 39","M68 6Q60 26 46 42L90 38","M76 22L94 46","M55 60L55 91","M55 60L87 60L87 91","M55 87L87 87"]],["室","ঘর","room","","シツ",["M50 0L50 11","M18 12L18 27","M18 12L82 12Q82 21 74 27","M24 32L76 32","M48 34Q42 48 30 56L70 54","M62 44L76 60","M28 72L72 72","M50 60L50 92","M14 92L86 92"]],["度","বার, ডিগ্রি","degree, times","たび","ド",["M50 2L50 14","M18 18L90 18","M22 18Q22 68 6 94","M32 38L88 38","M46 26L46 54","M72 26L72 54","M46 54L72 54","M34 64L76 64Q60 88 28 96","M42 70Q62 90 92 96"]],["待","অপেক্ষা","wait","ま","タイ",["M11 8Q8 19 3 28","M12 30Q9 45 2 57","M8 43L8 92","M53 17L83 17","M68 6L68 35","M48 35L88 35","M38 46L96 46","M78 36L78 90Q78 98 66 92","M50 62L60 76"]],["持","ধরা, রাখা","hold","も","ジ",["M3 29L15 29","M10 9L10 81Q10 90 5 83","M2 63L15 51","M53 17L83 17","M68 6L68 35","M48 35L88 35","M38 46L96 46","M78 36L78 90Q78 98 66 92","M50 62L60 76"]],["映","প্রতিফলিত হওয়া","reflect","うつ","エイ",["M7 22L7 71","M7 22L27 22L27 71","M7 45L27 45","M7 68L27 68","M50 24L50 52","M50 24L86 24L86 52","M40 52L96 52","M68 6Q68 70 38 96","M70 54Q78 82 98 92"]],["昼","দুপুর","daytime","ひる","チュウ",["M24 6L80 6L80 24","M24 24L80 24","M24 6Q24 38 8 52","M39 34L39 73","M39 34L69 34L69 73","M39 53L69 53","M39 71L69 71","M10 88L90 88"]],["理","যুক্তি","reason","","リ",["M6 26L32 26","M8 48L30 48","M19 26L19 70","M3 70L35 70","M46 8L46 46","M46 8L90 8L90 46","M46 27L90 27","M46 46L90 46","M68 8L68 92","M50 68L88 68","M40 92L96 92"]],["紙","কাগজ","paper","かみ","シ",["M21 6L8 30L23 28","M24 21L6 57L29 51","M25 40L30 57","M16 57L16 92","M8 64L4 83","M24 64L29 81","M86 8Q72 18 56 20","M56 20L56 84L72 74","M56 46L96 46","M74 20Q76 80 94 90L96 72"]],["計","হিসাব করা","measure","はか","ケイ",["M18 6L26 17","M4 28L40 28","M10 44L34 44","M10 59L34 59","M10 72L10 94","M10 72L34 72L34 94","M10 90L34 90","M48 42L98 42","M74 6L74 96"]],["問","প্রশ্ন","question","と","モン",["M11 9L11 94","M11 9L41 9L41 45","M11 27L41 27","M11 45L41 45","M59 9L59 45","M59 9L89 9L89 89Q89 96 78 90","M59 27L89 27","M59 45L89 45","M38 58L38 82","M38 58L62 58L62 82","M38 79L62 79"]],["開","খোলা","open","あ","カイ",["M11 9L11 94","M11 9L41 9L41 45","M11 27L41 27","M11 45L41 45","M59 9L59 45","M59 9L89 9L89 89Q89 96 78 90","M59 27L89 27","M59 45L89 45","M30 56L70 56","M24 72L76 72","M42 56Q42 82 26 92","M60 56L60 94"]],["集","জড়ো করা","gather","あつ","シュウ",["M36 2Q28 16 14 26","M28 16L28 62","M54 4L62 14","M28 22L82 22","M28 35L78 35","M28 48L78 48","M28 62L86 62","M54 22L54 62","M8 74L92 74","M50 62L50 98","M48 76Q36 88 12 96","M52 76Q66 88 90 94"]],["住","বাস করা","live, reside","す","ジュウ",["M28 10Q22 32 7 48","M19 32L19 92","M62 8L72 20","M44 34L90 34","M50 60L86 60","M68 34L68 90","M38 90L96 90"]],["低","নিচু","low","ひく","テイ",["M26 10Q21 32 7 48","M18 32L18 92","M74 6Q62 14 44 18","M44 18L44 80L60 68","M44 44L90 44","M62 18Q66 62 90 84L94 68","M50 94L68 94"]],["池","পুকুর","pond","いけ","チ",["M10 11L22 24","M4 38L16 51","M5 90Q14 72 21 56","M40 44L88 30Q92 62 78 70L70 62","M66 8L66 68","M50 22L50 76Q50 90 66 90L88 90Q96 88 94 72"]],["洗","ধোয়া","wash","あら","セン",["M9 11L20 24","M4 38L14 51","M4 90Q12 72 19 56","M53 11Q50 26 41 37","M50 26L83 26","M65 10L65 46","M39 48L91 48","M56 52Q55 78 40 90","M70 52L70 85Q70 89 79 89L88 89Q90 88 90 79"]],["暗","অন্ধকার","dark","くら","アン",["M6 22L6 71","M6 22L26 22L26 71","M6 45L26 45","M6 68L26 68","M67 6L67 17","M48 21L86 21","M56 26L60 41","M78 26L74 41","M41 44L93 44","M58 54L58 91","M58 54L76 54L76 91","M58 72L76 72","M58 90L76 90"]],["意","ভাবনা, অর্থ","idea, meaning","","イ",["M50 1L50 10","M26 12L74 12","M36 16L40 27","M64 16L60 27","M16 30L84 30","M38 37L38 65","M38 37L62 37L62 65","M38 50L62 50","M38 63L62 63","M23 80Q25 88 17 93","M38 77Q39 95 57 97Q74 97 73 88","M52 74L62 80","M73 78L86 84"]],["員","সদস্য","member","","イン",["M33 5L33 25","M33 5L67 5L67 25","M33 22L67 22","M30 35L30 76","M30 35L70 35L70 76","M30 48L70 48","M30 60L70 60","M30 74L70 74","M41 81Q36 90 23 97","M59 81L76 97"]],["答","উত্তর","answer","こた","トウ",["M26 2Q20 16 8 28","M22 14L46 14","M30 18L36 28","M66 2Q60 16 50 28","M62 14L92 14","M70 18L76 28","M50 34Q39 50 16 62","M50 36Q63 52 84 61","M36 59L64 59","M36 71L36 93","M36 71L64 71L64 93","M36 91L64 91"]],["研","গবেষণা, শান দেওয়া","polish, research","と","ケン",["M4 16L44 16","M24 16Q20 48 4 70","M16 48L16 86","M16 48L40 48L40 78","M16 78L40 78","M48 22L94 22","M42 54L98 54","M62 22Q64 70 46 94","M80 22L80 96"]],["究","অনুসন্ধান","investigate","きわ","キュウ",["M50 2L50 14","M14 18L14 34","M14 18L86 18Q86 28 78 34","M40 24Q34 36 24 42","M60 24Q68 36 78 40","M40 44Q40 76 12 96","M20 58L64 58Q60 80 64 90Q70 96 92 92L92 78"]],["軽","হালকা","light weight","かる","ケイ",["M9 15L39 15","M11 30L11 65","M11 30L37 30L37 65","M11 47L37 47","M11 62L37 62","M2 78L46 78","M24 6L24 94","M52 14L90 14Q76 38 50 50","M64 24Q80 40 96 48","M54 64L92 64","M73 64L73 90","M50 90L96 90"]],["転","ঘোরা, গড়ানো","roll, turn","ころ","テン",["M9 15L39 15","M11 30L11 65","M11 30L37 30L37 65","M11 47L37 47","M11 62L37 62","M2 78L46 78","M24 6L24 94","M56 20L90 20","M50 44L98 44","M74 44Q66 66 56 84L90 80","M80 62L94 92"]],["考","চিন্তা করা","consider","かんが","コウ",["M22 20L70 20","M46 4L46 40","M8 40L92 40","M84 8Q56 52 6 76","M42 56L76 56","M50 56Q48 62 42 70L80 70Q78 94 66 96L56 90"]],["者","ব্যক্তি","person","もの","シャ",["M22 18L72 18","M48 4L48 40","M8 40L92 40","M84 8Q56 54 6 74","M38 56L38 95","M38 56L68 56L68 95","M38 75L68 75","M38 93L68 93"]],["死","মৃত্যু","death","し","シ",["M8 12L92 12","M40 12Q32 46 8 70","M32 32L52 32Q44 70 14 94","M32 50L42 62","M86 36Q76 48 62 54","M62 20L62 80Q62 90 74 90L88 90Q96 88 94 72"]],["医","চিকিৎসা","medicine","","イ",["M10 10L92 10","M40 18Q34 34 24 44","M34 32L74 32","M28 54L80 54","M54 32Q52 68 24 82","M56 56Q66 72 80 80","M14 10L14 90L94 90"]],["声","কণ্ঠস্বর","voice","こえ","セイ",["M18 18L82 18","M50 4L50 34","M24 34L76 34","M24 48L24 72","M24 48L80 48L80 68","M24 68L80 68","M52 48L52 68","M24 48Q24 80 8 96"]],["売","বিক্রি করা","sell","う","バイ",["M20 18L80 18","M50 4L50 36","M28 36L72 36","M14 48L14 62","M14 50L86 50Q86 56 80 62","M40 62Q36 84 10 96","M60 62L60 86Q60 94 72 94L88 94Q94 92 92 78"]],["銀","রুপা","silver","","ギン",["M24 4Q18 18 4 30","M24 6Q32 18 44 24","M14 34L36 34","M6 52L46 52","M26 34L26 88","M12 62L18 76","M40 62L34 76","M4 90L46 86","M56 10L88 10L88 50","M56 30L88 30","M56 50L88 50","M56 10L56 92L72 82","M90 56L74 68","M66 52Q76 80 96 92"]]];
+const N5COUNT=K.length;
+N4.forEach(r=>{const a=read(r[3]),o=read(r[4]);K.push([r[0],r[1],r[2],r[3],a[0],a[1],r[4],o[0],o[1],r[5]])});
+let level=5;
+const inLevel=()=>level===5?K.slice(0,N5COUNT):K.slice(N5COUNT);
+const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg',BN='০১২৩৪৫৬৭৮৯';
+let cur=0,run=0;
+function el(tag,a){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);return e}
+function path(d,c){return el('path',{d,fill:'none','stroke-width':6,'stroke-linecap':'round','stroke-linejoin':'round',style:'stroke:var('+c+')'})}
+const num2=n=>String(n).replace(/\d/g,d=>BN[d]);
+let at=0;
+function base(s){s.replaceChildren(el('path',{d:'M50 2V98M2 50H98',style:'stroke:var(--line)','stroke-dasharray':'2 3','stroke-width':.5,fill:'none'}))}
+function dot(s,p,n){const o=p.getPointAtLength(0),t=el('text',{x:o.x,y:o.y+2,'text-anchor':'middle','font-size':6,style:'fill:var(--bg)'});t.textContent=num2(n);s.append(el('circle',{cx:o.x,cy:o.y,r:4.5,style:'fill:var(--fg)'}),t)}
+// frame(n): first n strokes written, the nth one highlighted
+function frame(s,S,n){base(s);S.forEach(d=>s.append(path(d,'--ghost')));let p;for(let i=0;i<n;i++){p=path(S[i],i===n-1?'--accent':'--fg');s.append(p)}return p}
+async function write(s,i){const p=s.appendChild(path(K[cur][9][i],'--accent')),n=p.getTotalLength();dot(s,p,i+1);p.style.strokeDasharray=n+' '+(n+20);await p.animate([{strokeDashoffset:n+8},{strokeDashoffset:0}],{duration:1400,fill:'forwards'}).finished}
+async function step(n){const me=++run,S=K[cur][9],s=$('svg');at=n;
+  $('step').textContent='দাগ '+num2(n)+'/'+num2(S.length);
+  frame(s,S,n-1);if(n>1)s.lastChild.style.stroke='var(--fg)';await write(s,n-1)}
+async function draw(){const S=K[cur][9];if(!S)return;
+  for(let i=1;i<=S.length;i++){const wait=step(i),me=run;await wait;await new Promise(r=>setTimeout(r,700));if(me!==run)return}
+  $('step').textContent='শেষ! মোট দাগ: '+num2(S.length)}
+function setup(){run++;at=0;const S=K[cur][9],s=$('svg'),strip=$('strip');strip.replaceChildren();$('ctl').hidden=!S;
+  if(!S){s.replaceChildren();const t=el('text',{x:50,y:76,'text-anchor':'middle','font-size':72,style:'fill:var(--fg)',class:'jp'});t.textContent=K[cur][0];s.append(t);$('step').textContent='এই কাঞ্জির লেখার নিয়ম এখনও যোগ হয়নি।';return}
+  S.forEach((d,i)=>{const f=document.createElement('figure'),m=el('svg',{viewBox:'0 0 100 100'});dot(m,frame(m,S,i+1),i+1);f.append(m,num2(i+1)+' নং দাগ');f.onclick=()=>step(i+1);strip.append(f)});
+  frame(s,S,0)}
+function show(i){cur=i;const k=K[i];
+  [...$('pick').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  $('info').innerHTML=`<dt>অর্থ</dt><dd class="big">${k[1]}</dd><dt>English</dt><dd>${k[2]}</dd><dt>কুন</dt><dd><span class="jp">${k[3]||'—'}</span> · ${k[4]} · ${k[5]}</dd><dt>অন</dt><dd><span class="jp">${k[6]}</span> · ${k[7]} · ${k[8]}</dd>`;
+  setup()}
+K.forEach((k,i)=>{const b=document.createElement('button');b.textContent=k[0];b.onclick=()=>{$('dlg').showModal();show(i);draw()};$('pick').append(b)});
+$('again').onclick=draw;
+$('next').onclick=()=>step(Math.min(at+1,K[cur][9].length));
+$('prev').onclick=()=>step(Math.max(at-1,1));
+$('close').onclick=()=>$('dlg').close();
+$('dlg').onclose=()=>run++;
+const bnum=n=>String(n).replace(/\d/g,d=>BN[d]);
+const card=v=>`<div class="card"><div class="big jp">${v[0]} <button class="say" data-s="${v[0]}" aria-label="শুনুন">🔊</button></div><div>উচ্চারণ: <b>${v[1]}</b> · ${v[2]}</div><div>${v[3]} · <span class="muted">${v[4]}</span></div></div>`;
+const plain=t=>t.toLowerCase().normalize('NFD').replace(/̄/g,'');
+let lesson=0;
+function words(){const q=plain($('q').value.trim()),n=Math.ceil(0);
+  const part=i=>V.slice(Math.floor(i*V.length/25),Math.floor((i+1)*V.length/25));
+  const r=q?V.filter(v=>plain(v.join(' ')).includes(q)):part(lesson);
+  $('lh').textContent=q?'খোঁজার ফল':'পাঠ '+bnum(lesson+1)+' · '+bnum(r.length)+'টা শব্দ';
+  $('words').innerHTML=r.map(card).join('')||'<p>কোনো শব্দ পাওয়া যায়নি।</p>';
+  [...$('lessons').children].forEach((b,i)=>b.setAttribute('aria-pressed',!q&&i===lesson))}
+for(let i=0;i<25;i++){const b=document.createElement('button');b.textContent='পাঠ '+bnum(i+1);b.onclick=()=>{lesson=i;$('q').value='';words()};$('lessons').append(b)}
+$('q').oninput=words;
+const chap=(g,i)=>`<details><summary><b>অধ্যায় ${String(i+1).replace(/\d/g,d=>BN[d])}</b> · <span class="jp">${g.p}</span><br>${g.t}</summary><h3>বুঝে নিন</h3>${g.x.map(t=>`<p>${t}</p>`).join('')}<h3>গঠন</h3><p class="box"><b>${g.f}</b></p><h3>উদাহরণ</h3>${g.e.map(e=>`<div class="box"><div class="jp big">${e[0]} <button class="say" data-s="${e[0]}" aria-label="শুনুন">🔊</button></div><div>উচ্চারণ: ${e[1]}</div><div class="muted">${e[2]}</div><div>${e[3]} <span class="muted">${e[4]}</span></div></div>`).join('')}${g.q?`<h3>খেয়াল রাখুন</h3><p>${g.m}</p><h3>নিজে চেষ্টা করুন</h3><p>${g.q[0]}</p><details><summary>উত্তর দেখুন</summary><p class="jp">${g.q[1]}</p></details>`:''}</details>`;
+const LS=[[0],[1],[2],[5,6],[7],[8,9],[3],[4,10],[11],[12],[13],[14,15],[21],[22],[23],[16],[17,26],[18],[19,20],[27,28],[29,30],[31,32],[24,33,41],[25,42],[34,35,43]];
+[[15,36],[16,37],[13,38],[18,39],[18,40],[20,44],[21,45]].forEach(([l,j])=>{if(G[j]&&!LS.some(x=>x.includes(j)))LS[l].push(j)});
+let no=0;
+$('gram').innerHTML=LS.map((l,n)=>`<details class="card"><summary><b>পাঠ ${String(n+1).replace(/\d/g,d=>BN[d])}</b> · ${l.map(j=>G[j].t).join(', ')}</summary>${l.map(j=>chap(G[j],no++)).join('')}</details>`).join('');
+function route(){const h=['kanji','vocabulary','grammar','kana','quiz','test'].includes(location.hash.slice(1))?location.hash.slice(1):'kanji';
+  ['home','kanji','vocabulary','grammar','kana','quiz','test'].forEach(n=>$('s-'+n).hidden=n!==h);
+  
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  scrollTo(0,0);$('dlg').close();run++}
+const num=n=>String(n).replace(/\d/g,d=>BN[d]);
+$('count').textContent=num(K.length)+'টা কাঞ্জি · লেখার নিয়মসহ';
+function say(t){if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=.8;speechSynthesis.speak(u)}
+document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b)say(b.dataset.s)});
+const rows='あいうえお かきくけこ さしすせそ たちつてと なにぬねの はひふへほ まみむめも や_ゆ_よ らりるれろ わ___を ん____'.replace(/ /g,'');
+for(const [id,off] of [['hira',0],['kata',96]])for(const c of rows){const b=document.createElement(c==='_'?'span':'button');if(c!=='_'){const x=String.fromCharCode(c.charCodeAt(0)+off),r=read(c);b.className='say';b.dataset.s=x;b.innerHTML=`<span class="jp big">${x}</span><br>${r[0]} · ${r[1]}`}$(id).append(b)}
+let mode='k',score=0,total=0;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function ask(){const L=mode==='v'?V:inLevel(),col=mode==='v'?3:1,it=pick(L),opts=[it[col]];
+  while(opts.length<4){const o=pick(L)[col];if(!opts.includes(o))opts.push(o)}
+  opts.sort(()=>Math.random()-.5);
+  $('qq').textContent=it[0];$('qr').textContent='সঠিক: '+num(score)+'/'+num(total);$('qo').replaceChildren();
+  let done=false;
+  opts.forEach(o=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{if(done)return;done=true;total++;const ok=o===it[col];if(ok)score++;b.className=ok?'ok':'no';
+    $('qr').textContent=(ok?'✔ ঠিক হয়েছে! ':'✘ ভুল। সঠিক উত্তর: '+it[col]+'। ')+'সঠিক: '+num(score)+'/'+num(total)};$('qo').append(b)})}
+$('qn').onclick=ask;$('qv').onclick=()=>{mode='v';score=total=0;ask()};$('qk').onclick=()=>{mode='k';score=total=0;ask()};ask();
+// particle questions: sentence, answer, three wrong
+const PQ=[['わたし（　）がくせいです。','は','を','に','で'],['みず（　）のみます。','を','で','に','へ'],['がっこう（　）いきます。','に','を','が','で'],['いえ（　）べんきょうします。','で','を','が','の'],['これは わたし（　）ほんです。','の','を','で','に'],['へやに ねこ（　）います。','が','を','で','へ'],['ともだち（　）いっしょに いきます。','と','を','が','の'],['くじ（　）ごじまで はたらきます。','から','まで','を','が'],['バス（　）でんしゃのほうが はやいです。','より','まで','しか','など'],['さかな（　）すきです。','が','を','に','で'],['でんしゃ（　）かいしゃに いきます。','で','を','が','の'],['あしたは あめ（　）。','でしょう','ください','ましょう','ません']];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function mc(q,right,pool){const o=[right];for(const x of shuffle(pool)){if(o.length===4)break;if(!o.includes(x))o.push(x)}return{q,right,o:shuffle(o)}}
+let paper=[],timer=null,left=0;
+function finish(){if(!timer)return;clearInterval(timer);timer=null;let ok=0;
+  paper.forEach((p,i)=>{const box=$('paper').children[i];box.querySelectorAll('input').forEach(r=>{r.disabled=true;if(r.value===p.right)r.parentNode.classList.add('ok');else if(r.checked)r.parentNode.classList.add('no')});if(box.querySelector('input:checked')?.value===p.right)ok++});
+  $('result').textContent='ফলাফল: '+num(ok)+'/'+num(paper.length)+'। সবুজ হলো সঠিক উত্তর।';$('submit').hidden=true;$('start').textContent='নতুন টেস্ট'}
+$('start').onclick=()=>{clearInterval(timer);
+  const bnK=K.map(k=>k[1]),bnV=V.map(v=>v[3]);
+  paper=shuffle(inLevel()).slice(0,30).map(k=>mc('কাঞ্জি '+k[0]+' মানে কী?',k[1],bnK));
+  $('paper').innerHTML=paper.map((p,i)=>`<div class="card q"><p><b>${num(i+1)}.</b> ${p.q}</p>${p.o.map(o=>`<label><input type="radio" name="q${i}" value="${o}"> ${o}</label>`).join('')}</div>`).join('');
+  $('result').textContent='';$('submit').hidden=false;$('start').textContent='আবার শুরু';left=1200;
+  const tick=()=>{$('clock').textContent='সময় বাকি: '+num(Math.floor(left/60))+':'+num(String(left%60).padStart(2,'0'));if(left--<=0)finish()};
+  timer=setInterval(tick,1000);tick()};
+$('submit').onclick=finish;
+function setLevel(n){level=n;
+  [...$('pick').children].forEach((b,i)=>b.hidden=(i<N5COUNT)!==(n===5));
+  $('l5').setAttribute('aria-pressed',n===5);$('l4').setAttribute('aria-pressed',n===4);
+  $('lvh').textContent='N'+n+' · '+num(inLevel().length)+'টা কাঞ্জি';
+  clearInterval(timer);timer=null;$('paper').replaceChildren();$('submit').hidden=true;$('clock').textContent=$('result').textContent='';score=total=0;ask()}
+$('l5').onclick=()=>setLevel(5);$('l4').onclick=()=>setLevel(4);setLevel(5);
+$('count').textContent='N5: '+num(N5COUNT)+'টা · N4: '+num(K.length-N5COUNT)+'টা কাঞ্জি';
+addEventListener('hashchange',route);words();show(0);route();
+setTimeout(()=>{$('splash').hidden=true;},3600);
+
+// themes: sky top, sky bottom, sun, mountain, ground, falling colour
+const TH={sakura:['#bfe3ff','#ffe3ee','#ff8fab','#7d8fc4','#8fc47a','#ff9ebb'],fuji:['#5fb2f0','#d9f1ff','#fff3b0','#3f5f9e','#4c9a6a',''],momiji:['#ffb76b','#ffe8c2','#e8512f','#8a5a6e','#b5762f','#e8622c'],night:['#0b1445','#3b2a6b','#fdf3c0','#26305f','#16213f','#fff2a8']};
+function theme(n){if(!TH[n])n='sakura';const [a,b,sun,mt,gr,fl]=TH[n];
+  let tree='';if(n!=='fuji')for(const [x,y,r] of [[18,58,22],[46,46,26],[70,66,18],[34,72,20]])tree+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${n==='night'?'#4a3d72':fl}"/>`;
+  $('scene').innerHTML=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="360" height="150" fill="url(#sky)"/><circle cx="290" cy="36" r="20" fill="${sun}"/><path d="M80 128L165 38Q180 30 195 38L280 128Z" fill="${mt}"/><path d="M143 61L165 38Q180 30 195 38L217 61L204 55L192 66L180 54L167 67L156 55Z" fill="#fff"/><rect y="122" width="360" height="28" fill="${gr}"/><g fill="#d9381e"><rect x="292" y="86" width="6" height="52"/><rect x="332" y="86" width="6" height="52"/><path d="M278 78Q315 88 352 78L350 88Q315 96 280 88Z"/><rect x="286" y="98" width="58" height="5"/></g>${n==='fuji'?'':'<rect x="38" y="70" width="8" height="66" fill="#6b4a36"/>'}${tree}`;
+  const f=$('fall');f.replaceChildren();if(fl)for(let i=0;i<14;i++){const p=document.createElement('i');p.style.cssText=`left:${Math.random()*100}%;background:${fl};animation-duration:${7+Math.random()*7}s;animation-delay:${-Math.random()*12}s`;f.append(p)}
+  document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===n));
+  try{localStorage.setItem('theme-jp',n)}catch(e){}}
+document.querySelectorAll('[data-t]').forEach(x=>x.onclick=()=>theme(x.dataset.t));
+let saved;try{saved=localStorage.getItem('theme-jp')}catch(e){}theme(saved);
+// original koto-like tune on a Japanese pentatonic scale, generated in the browser
+let ac,loop,beat=0;
+const TUNE=[69,0,70,74,76,0,74,70,69,0,65,64,69,0,0,0,76,77,76,74,70,0,74,76,74,70,69,65,64,0,0,0];
+function pluck(m,v){const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=440*2**((m-69)/12);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+1.4);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1.5)}
+$('music').onclick=()=>{const b=$('music');
+  if(loop){clearInterval(loop);loop=null;b.textContent='♪ সুর চালু করুন';b.setAttribute('aria-pressed','false');return}
+  ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+  loop=setInterval(()=>{if(TUNE[beat%32])pluck(TUNE[beat%32],.12);if(beat%8===0)pluck(45,.08);beat++},420);
+  b.textContent='■ সুর বন্ধ করুন';b.setAttribute('aria-pressed','true')};
+</script>
+
+</body>
+</html>
