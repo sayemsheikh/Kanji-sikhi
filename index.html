@@ -1094,11 +1094,12 @@ const inLevel=()=>level===5?K.slice(0,N5COUNT):K.slice(N5COUNT);
 const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg',BN='০১২৩৪৫৬৭৮৯';
 let cur=0,run=0;
 function el(tag,a){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);return e}
-function path(d,c){return el('path',{d,fill:'none','stroke-width':6,'stroke-linecap':'round','stroke-linejoin':'round',style:'stroke:var('+c+')'})}
+const nStroke=()=>(K[cur][9]||[]).length;
+function path(d,c){return el('path',{d,fill:'none','stroke-width':nStroke()>12?3.2:nStroke()>8?4:6,'stroke-linecap':'round','stroke-linejoin':'round',style:'stroke:var('+c+')'})}
 const num2=n=>String(n).replace(/\d/g,d=>BN[d]);
 let at=0;
 function base(s){s.replaceChildren(el('path',{d:'M50 2V98M2 50H98',style:'stroke:var(--line)','stroke-dasharray':'2 3','stroke-width':.5,fill:'none'}))}
-function dot(s,p,n){const o=p.getPointAtLength(0),t=el('text',{x:o.x,y:o.y+2,'text-anchor':'middle','font-size':6,style:'fill:var(--bg)'});t.textContent=num2(n);s.append(el('circle',{cx:o.x,cy:o.y,r:4.5,style:'fill:var(--fg)'}),t)}
+function dot(s,p,n){const o=p.getPointAtLength(0),t=el('text',{x:o.x,y:o.y+(nStroke()>8?1.4:2),'text-anchor':'middle','font-size':nStroke()>8?4.2:6,style:'fill:var(--bg)'});t.textContent=num2(n);s.append(el('circle',{cx:o.x,cy:o.y,r:nStroke()>8?3.1:4.5,style:'fill:var(--fg)'}),t)}
 // frame(n): first n strokes written, the nth one highlighted
 function frame(s,S,n){base(s);S.forEach(d=>s.append(path(d,'--ghost')));let p;for(let i=0;i<n;i++){p=path(S[i],i===n-1?'--accent':'--fg');s.append(p)}return p}
 async function write(s,i){const p=s.appendChild(path(K[cur][9][i],'--accent')),n=p.getTotalLength();dot(s,p,i+1);p.style.strokeDasharray=n+' '+(n+20);await p.animate([{strokeDashoffset:n+8},{strokeDashoffset:0}],{duration:1400,fill:'forwards'}).finished}
